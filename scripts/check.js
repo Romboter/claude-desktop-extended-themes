@@ -5,7 +5,7 @@ const fs = require("fs"), path = require("path");
 const { hex, resolve } = require("./build");
 const { validate, isObj } = require("./validate");
 
-const KEYS = "name title version description author repository info tags hidden extends light dark spinner backdrop chatFont customCss".split(" ");
+const KEYS = "name title version description author repository info tags hidden extends light dark spinner backdrop chatFont customCss messageStyle".split(" ");
 const FEW = ["surface", "text", "accent", "pro", "danger", "success", "warning"];
 const NEEDED = ["--bg-000", "--bg-100", "--bg-200", "--text-000", "--accent-brand"];
 // The scenes the app ships (extensions/themes/scenes.js there).
@@ -24,6 +24,8 @@ const isVars = (o) => isObj(o) && Object.entries(o).every(([k, v]) => k.startsWi
 // One light or dark mode as written.
 function modeProblems(m) {
   if (!isObj(m)) return ["must be an object"];
+  const { messageStyle, ...colorsOnly } = m; // validate() checks it
+  m = colorsOnly;
   if (m.surface === undefined && m.text === undefined) return isVars(m) ? [] : ["must hold only --variables, or surface, text and accent"];
   const out = [];
   for (const k of ["surface", "text"]) if (m[k] === undefined) out.push("needs " + k);

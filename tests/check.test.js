@@ -19,6 +19,8 @@ assert.deepStrictEqual(check(root), []); // every bundled theme
 // the guide's worked example
 const example = JSON.parse(fs.readFileSync(path.join(root, "CONTRIBUTING.md"), "utf8").match(/```json\r?\n(\{\r?\n  "name": "harbor-fog"[\s\S]*?)```/)[1]);
 put("harbor-fog", example);
+const bubble = { user: { background: "#202020", color: "#ffffff", radius: "4px" } };
+put("styled", { light: { ...few, messageStyle: bubble }, dark: { "--bg-000": "0 0% 8%", "--bg-100": "0 0% 6%", "--bg-200": "0 0% 4%", "--text-000": "0 0% 95%", "--accent-brand": "1 50% 60%", messageStyle: bubble }, messageStyle: bubble });
 put("child", { extends: "harbor-fog", light: { "--accent-brand": "200 80% 30%" } });
 assert.deepStrictEqual(check(at), []);
 
@@ -38,6 +40,8 @@ const refused = (theme, why, log) => {
   assert(out.some((l) => why.test(l)), why + " not in " + JSON.stringify(out));
 };
 refused({ customCss: "@import 'x';" }, /refused: .*@import/);
+refused({ messageStyle: { user: { background: "red;}*{display:none" } } }, /messageStyle background is not a plain value/);
+refused({ messageStyle: { user: { color: "#ffffff" } } }, /messageStyle for user is hard to read/);
 refused({ customCss: "a{background:url(https://x/y.png)}" }, /remote url/);
 refused({ backdrop: { svg: "<svg><script/></svg>" } }, /<script> element/);
 refused({ backdrop: { svg: '<svg onload="x()"/>' } }, /event handler/);
