@@ -45,7 +45,7 @@ Then look at the colors yourself; the check knows about contrast, not taste.
     "surface": "#101b26",
     "text": "#dbe6ee",
     "accent": "#e8875f",
-    "overrides": { "--bg-000": "210 40% 13%" }
+    "overrides": { "--bg-000": "#152433" }
   },
   "spinner": {
     "viewBox": "0 0 100 100",
@@ -86,6 +86,7 @@ First version.
 | `backdrop` | | A scene behind the conversation (below) |
 | `chatFont` | | A CSS `font-family` for messages. Only fonts installed on the reader's computer |
 | `customCss` | | CSS, as a string or a list of lines |
+| `messageStyle` | | How message bubbles look (below) |
 
 ## Colors
 
@@ -118,7 +119,7 @@ white until it reaches 4.5:1; `overrides` are applied after that, exactly as wri
 
 ### Overrides and full palettes
 
-`overrides` takes variable names with `H S% L%` values, not hex: `"--bg-000": "210 40% 13%"`.
+`overrides` takes variable names with `#rrggbb` or `H S% L%` values: `"--bg-000": "#152433"`.
 
 A mode may instead set the variables directly, as the themes imported from claude-desktop-extra do. Give at least
 `--bg-000`, `--bg-100`, `--bg-200`, `--text-000` and `--accent-brand`, and in practice the whole set: whatever you
@@ -135,6 +136,21 @@ font and CSS unless you give your own. For colors:
 - variables (`"light": { "--accent-brand": "200 80% 30%" }`) replace those variables and keep the rest
 - a few colors (`surface`, `text`, ...) replace the whole mode
 - no `light` or `dark` keeps the base's
+
+## Message styles
+
+```json
+"messageStyle": {
+  "user": { "background": "#a4472a", "color": "#ffffff", "radius": "4px" },
+  "claude": { "background": "#e4ebef", "color": "#1d2a33", "border": "1px solid #c2ced6" }
+}
+```
+
+It goes at the top level, or inside `light` or `dark` to differ by mode. `user` is your messages, `claude` Claude's
+replies. Each takes `background`, `color`, `radius`, `border`, `shadow`, `fontStyle` and `fontWeight`, as plain CSS
+values with no quotes or `url()`. `background` and `color` are `#rrggbb` and must reach 4.5:1; if you set one, the
+other comes from the theme's `surface` or `text`. Give both modes a pair that fits: one top-level dark background is
+hard to read in light mode and is refused.
 
 ## Spinners
 

@@ -47,8 +47,9 @@ function zip(files) { // [[name, Buffer]]
   return Buffer.concat([...out, dir, end]);
 }
 
-// "H S% L%" (the value of a theme variable) to "#rrggbb".
+// "H S% L%" (the value of a theme variable) to "#rrggbb". An override may be written as hex already.
 function hex(hsl) {
+  if (/^#[0-9a-f]{6}$/i.test(hsl)) return hsl.toLowerCase();
   const m = /^\s*([\d.]+)\s+([\d.]+)%\s+([\d.]+)%\s*$/.exec(hsl);
   if (!m) throw new Error("not an 'H S% L%' color: " + hsl);
   const h = Number(m[1]), s = m[2] / 100, l = m[3] / 100, a = s * Math.min(l, 1 - l);
