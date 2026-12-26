@@ -1,0 +1,1282 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "claude",
+      "title": "Claude Extended",
+      "version": "0cc50266",
+      "url": "https://github.com/Romboter/claude-desktop-extended-themes/releases/download/themes-1/claude-0cc50266.zip",
+      "sha256": "0cc5026683d489dc6d67abeeebec8cf9a88bef15f080e962b77c6f5f634a81b6",
+      "themes": [
+        {
+          "name": "arch-linux",
+          "title": "Arch Linux",
+          "light": [
+            "#ffffff",
+            "#121921",
+            "#0b73b8",
+            "#3d6b8f",
+            "#d56767",
+            "#db840a",
+            "#1eb455"
+          ],
+          "dark": [
+            "#19222d",
+            "#e6edf5",
+            "#3ba9e8",
+            "#7dd4fc",
+            "#f87171",
+            "#facc15",
+            "#4ade80"
+          ]
+        },
+        {
+          "name": "ark-hangar",
+          "title": "Ark Hangar",
+          "light": [
+            "#ffffff",
+            "#1c1c1c",
+            "#166688",
+            "#5d44a7",
+            "#ba262b",
+            "#956b09",
+            "#177248"
+          ],
+          "dark": [
+            "#373634",
+            "#f5f5f5",
+            "#51aed6",
+            "#9d8ad6",
+            "#db5c60",
+            "#f0c919",
+            "#45b07a"
+          ]
+        },
+        {
+          "name": "aurora",
+          "title": "Aurora",
+          "light": [
+            "#f1f9f7",
+            "#0f2426",
+            "#147a67",
+            "#1b6996",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#15202b",
+            "#e3f5f0",
+            "#48f0b8",
+            "#5cc9ff",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "blueprint",
+          "title": "Blueprint",
+          "light": [
+            "#f0f6fc",
+            "#0e2440",
+            "#1459a8",
+            "#187b8c",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#172942",
+            "#e3f0fc",
+            "#6cb8ff",
+            "#4ce0d4",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "braille-stars",
+          "title": "Braille Stars",
+          "light": [
+            "#f5f3fa",
+            "#1b162e",
+            "#5d42a6",
+            "#2b6e8a",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#1c192a",
+            "#eae6f7",
+            "#b49cf7",
+            "#6cc5eb",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "cachyos",
+          "title": "CachyOS",
+          "light": [
+            "#ffffff",
+            "#0e1f1e",
+            "#007d64",
+            "#007aa3",
+            "#d56767",
+            "#db840a",
+            "#16aca0"
+          ],
+          "dark": [
+            "#14222a",
+            "#e4f3f1",
+            "#18c9a6",
+            "#22c5ea",
+            "#f87171",
+            "#fbbe24",
+            "#2dd4be"
+          ]
+        },
+        {
+          "name": "catppuccin-frappe",
+          "title": "Catppuccin Frappe",
+          "light": [
+            "#ffffff",
+            "#4c4f69",
+            "#8839ef",
+            "#1e66f5",
+            "#e64552",
+            "#fe640b",
+            "#179299"
+          ],
+          "dark": [
+            "#363a4f",
+            "#c6d0f5",
+            "#ca9ee6",
+            "#8ca9ee",
+            "#e78284",
+            "#ef9e76",
+            "#a6d189"
+          ]
+        },
+        {
+          "name": "catppuccin-latte",
+          "title": "Catppuccin Latte",
+          "light": [
+            "#ffffff",
+            "#4c4f69",
+            "#8839ef",
+            "#1e66f5",
+            "#e64552",
+            "#fe640b",
+            "#179299"
+          ],
+          "dark": [
+            "#252537",
+            "#cdd6f4",
+            "#cba6f7",
+            "#89b4fa",
+            "#f38ba8",
+            "#fab387",
+            "#a7e3a1"
+          ]
+        },
+        {
+          "name": "catppuccin-macchiato",
+          "title": "Catppuccin Macchiato",
+          "light": [
+            "#ffffff",
+            "#4c4f69",
+            "#8839ef",
+            "#1e66f5",
+            "#e64552",
+            "#fe640b",
+            "#179299"
+          ],
+          "dark": [
+            "#2a2d42",
+            "#cad3f5",
+            "#c7a0f6",
+            "#8aadf4",
+            "#ed8796",
+            "#f5a87f",
+            "#a6da95"
+          ]
+        },
+        {
+          "name": "catppuccin-mocha",
+          "title": "Catppuccin Mocha",
+          "light": [
+            "#ffffff",
+            "#4c4f69",
+            "#8839ef",
+            "#1e66f5",
+            "#e64552",
+            "#fe640b",
+            "#179299"
+          ],
+          "dark": [
+            "#252537",
+            "#cdd6f4",
+            "#cba6f7",
+            "#89b4fa",
+            "#f38ba8",
+            "#fab387",
+            "#a7e3a1"
+          ]
+        },
+        {
+          "name": "debian",
+          "title": "Debian",
+          "light": [
+            "#ffffff",
+            "#231418",
+            "#a81d32",
+            "#5e4b75",
+            "#e03232",
+            "#db840a",
+            "#1eb455"
+          ],
+          "dark": [
+            "#241c1f",
+            "#f4ebee",
+            "#e85d74",
+            "#a78bfa",
+            "#f87171",
+            "#fbbe24",
+            "#4ade80"
+          ]
+        },
+        {
+          "name": "deep-water",
+          "title": "Deep Water",
+          "light": [
+            "#eff7fa",
+            "#0c2230",
+            "#12688a",
+            "#3f55a6",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#14212d",
+            "#dcf0f7",
+            "#38d1e8",
+            "#7897f5",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "departure-board",
+          "title": "Departure Board",
+          "light": [
+            "#f9f5ed",
+            "#1f1b14",
+            "#b86a11",
+            "#8a4324",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#221f1a",
+            "#f5ecd8",
+            "#ffb938",
+            "#f07848",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "dither-dunes",
+          "title": "Dither Dunes",
+          "light": [
+            "#f9f1e4",
+            "#2e1d10",
+            "#bf5926",
+            "#8a3c48",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#29202f",
+            "#f5e8d5",
+            "#ed8147",
+            "#c4749c",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "dither-dunes-night",
+          "title": "Dither Dunes Night",
+          "light": [
+            "#f5eff7",
+            "#23172e",
+            "#6e45a3",
+            "#3b6ba6",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#201c2f",
+            "#eae3f7",
+            "#a788f0",
+            "#6ca5f0",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "dragonball",
+          "title": "Dragon Ball",
+          "light": [
+            "#ffffff",
+            "#131f38",
+            "#c25405",
+            "#1f4fbf",
+            "#e7183a",
+            "#cd910e",
+            "#28a464"
+          ],
+          "dark": [
+            "#22283a",
+            "#f6f1e6",
+            "#ff8d1a",
+            "#5b8cff",
+            "#ff4d6b",
+            "#ffcf3d",
+            "#5fd18b"
+          ]
+        },
+        {
+          "name": "ember",
+          "title": "Ember",
+          "light": [
+            "#faf3ed",
+            "#29160e",
+            "#c44c20",
+            "#8f3241",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#241a16",
+            "#f7e6dc",
+            "#ff7738",
+            "#f05867",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "endeavouros",
+          "title": "EndeavourOS",
+          "light": [
+            "#ffffff",
+            "#1b1629",
+            "#6835a3",
+            "#b83d53",
+            "#d56767",
+            "#db840a",
+            "#1eb455"
+          ],
+          "dark": [
+            "#1d182f",
+            "#efeaf8",
+            "#9d7aff",
+            "#f2798f",
+            "#f87171",
+            "#fbbe24",
+            "#4ade80"
+          ]
+        },
+        {
+          "name": "fedora",
+          "title": "Fedora",
+          "light": [
+            "#ffffff",
+            "#151d2b",
+            "#295a9e",
+            "#2b79ad",
+            "#e23743",
+            "#d78f00",
+            "#35a16b"
+          ],
+          "dark": [
+            "#1c2230",
+            "#eaedf4",
+            "#62afe6",
+            "#78a5e8",
+            "#f66151",
+            "#f6d52d",
+            "#57e388"
+          ]
+        },
+        {
+          "name": "final-fantasy",
+          "title": "Final Fantasy",
+          "light": [
+            "#faf7ef",
+            "#2a2416",
+            "#21398f",
+            "#8a6310",
+            "#d62b3a",
+            "#c78812",
+            "#3c9b62"
+          ],
+          "dark": [
+            "#15245b",
+            "#ffffff",
+            "#f0c560",
+            "#9fb4e8",
+            "#ff6b6b",
+            "#ffd166",
+            "#7fdc9f"
+          ]
+        },
+        {
+          "name": "gameboy",
+          "title": "Game Boy",
+          "light": [
+            "#e8e5df",
+            "#26231c",
+            "#a3215b",
+            "#34379a",
+            "#e22642",
+            "#cc9200",
+            "#5ca117"
+          ],
+          "dark": [
+            "#0e340e",
+            "#9cbc0f",
+            "#9cbc0f",
+            "#7c9c14",
+            "#d8703c",
+            "#d7b22c",
+            "#8aac0f"
+          ]
+        },
+        {
+          "name": "gentoo",
+          "title": "Gentoo",
+          "light": [
+            "#ffffff",
+            "#1c1829",
+            "#54487a",
+            "#6f599e",
+            "#d56767",
+            "#db840a",
+            "#1eb455"
+          ],
+          "dark": [
+            "#1e1b2e",
+            "#eeecf6",
+            "#a596e6",
+            "#c59ce8",
+            "#f87171",
+            "#fbbe24",
+            "#4ade80"
+          ]
+        },
+        {
+          "name": "gta-i",
+          "title": "GTA I",
+          "light": [
+            "#f4f1eb",
+            "#121721",
+            "#be7a04",
+            "#134ecd",
+            "#eb1414",
+            "#db8d06",
+            "#1da54f"
+          ],
+          "dark": [
+            "#1d222a",
+            "#fff7e0",
+            "#ffaa00",
+            "#3b83f7",
+            "#f73b3b",
+            "#ffc414",
+            "#24db67"
+          ]
+        },
+        {
+          "name": "gta-ii",
+          "title": "GTA II",
+          "light": [
+            "#f3f4f7",
+            "#111522",
+            "#b4222c",
+            "#ae7d09",
+            "#da1b28",
+            "#d3980d",
+            "#1da54f"
+          ],
+          "dark": [
+            "#181d2a",
+            "#f5f5f5",
+            "#e3313c",
+            "#f6bc28",
+            "#f43440",
+            "#faba19",
+            "#21de66"
+          ]
+        },
+        {
+          "name": "gta-iii",
+          "title": "GTA III",
+          "light": [
+            "#f0f4f4",
+            "#112022",
+            "#1b7462",
+            "#c51147",
+            "#eb1455",
+            "#d17710",
+            "#20977a"
+          ],
+          "dark": [
+            "#1a282b",
+            "#e7f3f2",
+            "#5bc2b1",
+            "#ef2561",
+            "#f22c67",
+            "#f2922c",
+            "#41c8ad"
+          ]
+        },
+        {
+          "name": "gta-iv",
+          "title": "GTA IV",
+          "light": [
+            "#f3f5f6",
+            "#121721",
+            "#b4720e",
+            "#2e4360",
+            "#d71d1d",
+            "#d58b0b",
+            "#259d51"
+          ],
+          "dark": [
+            "#1d222a",
+            "#f3f1ed",
+            "#ffaa00",
+            "#90a4c1",
+            "#ef3939",
+            "#ffad0a",
+            "#2fc666"
+          ]
+        },
+        {
+          "name": "gta-v",
+          "title": "GTA V",
+          "light": [
+            "#f9f7f1",
+            "#11221a",
+            "#1f7a3a",
+            "#bd600f",
+            "#e62719",
+            "#d5840b",
+            "#259d49"
+          ],
+          "dark": [
+            "#1b262a",
+            "#ebf4ee",
+            "#43c75d",
+            "#3eace0",
+            "#f24236",
+            "#f6a31e",
+            "#36c953"
+          ]
+        },
+        {
+          "name": "gta-vi",
+          "title": "GTA VI",
+          "light": [
+            "#fffaf6",
+            "#230236",
+            "#ca165e",
+            "#3c2ec2",
+            "#df1616",
+            "#d25704",
+            "#129189"
+          ],
+          "dark": [
+            "#2f0d45",
+            "#fff2e5",
+            "#f85498",
+            "#8d7df2",
+            "#f94e48",
+            "#ff983d",
+            "#24dbcf"
+          ]
+        },
+        {
+          "name": "halftone-dawn",
+          "title": "Halftone Dawn",
+          "light": [
+            "#faf3ec",
+            "#2e1a18",
+            "#d15438",
+            "#9e4770",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#2e222f",
+            "#f7e9dc",
+            "#f0785a",
+            "#c97ab8",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "halftone-dusk",
+          "title": "Halftone Dusk",
+          "light": [
+            "#f7f0f5",
+            "#24162b",
+            "#9c4178",
+            "#5a48a8",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#241e31",
+            "#f2e6f5",
+            "#e8749c",
+            "#9d86f2",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "honu-lagoon",
+          "title": "Honu Lagoon",
+          "light": [
+            "#e4f7f3",
+            "#0c3330",
+            "#0f7a73",
+            "#1b8ca6",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#163432",
+            "#daf5ef",
+            "#38d4c7",
+            "#5bc7f2",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "ink-seal",
+          "title": "Ink Seal",
+          "light": [
+            "#fcfbf8",
+            "#1f1c19",
+            "#b82d1e",
+            "#3a3a46",
+            "#3a3a46",
+            "#3a3a46",
+            "#3a3a46"
+          ],
+          "dark": [
+            "#33302e",
+            "#f0ede5",
+            "#ed6d5a",
+            "#3a3a46",
+            "#3a3a46",
+            "#3a3a46",
+            "#3a3a46"
+          ]
+        },
+        {
+          "name": "kali-linux",
+          "title": "Kali Linux",
+          "light": [
+            "#ffffff",
+            "#121821",
+            "#1f5dc7",
+            "#2e6b85",
+            "#d56767",
+            "#db840a",
+            "#1eb455"
+          ],
+          "dark": [
+            "#161d27",
+            "#e6edf6",
+            "#5897f5",
+            "#38bef8",
+            "#f87171",
+            "#facc15",
+            "#4ade80"
+          ]
+        },
+        {
+          "name": "koi-mosaic",
+          "title": "Koi Mosaic",
+          "light": [
+            "#f4efe4",
+            "#242119",
+            "#c94922",
+            "#d4841c",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#272620",
+            "#f2ebd9",
+            "#eb6538",
+            "#f2a93c",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "linux-from-scratch",
+          "title": "Linux From Scratch",
+          "light": [
+            "#ffffff",
+            "#111726",
+            "#005dd6",
+            "#9c6d00",
+            "#d56767",
+            "#dfa400",
+            "#3eaa44"
+          ],
+          "dark": [
+            "#171f31",
+            "#eaeff8",
+            "#4da3ff",
+            "#f0b429",
+            "#f87171",
+            "#fbbe24",
+            "#4ade80"
+          ]
+        },
+        {
+          "name": "linux-mint",
+          "title": "Linux Mint",
+          "light": [
+            "#ffffff",
+            "#172116",
+            "#3c7a22",
+            "#2e7d63",
+            "#d56767",
+            "#d78f00",
+            "#42a932"
+          ],
+          "dark": [
+            "#1d261e",
+            "#eaf2e8",
+            "#87be43",
+            "#6cc79e",
+            "#f87171",
+            "#facc15",
+            "#86efac"
+          ]
+        },
+        {
+          "name": "manjaro",
+          "title": "Manjaro",
+          "light": [
+            "#ffffff",
+            "#11211e",
+            "#127d69",
+            "#2e7080",
+            "#d56767",
+            "#db840a",
+            "#1eb455"
+          ],
+          "dark": [
+            "#1a2725",
+            "#e6f3f0",
+            "#35bfa3",
+            "#5cb7cc",
+            "#f87171",
+            "#fbbe24",
+            "#35bfa3"
+          ]
+        },
+        {
+          "name": "mario",
+          "title": "Mario",
+          "light": [
+            "#ebf7ff",
+            "#0b1837",
+            "#e01e1a",
+            "#0a63c2",
+            "#e61919",
+            "#e69900",
+            "#148f2f"
+          ],
+          "dark": [
+            "#32221a",
+            "#fbf7ef",
+            "#d51f0b",
+            "#42adfa",
+            "#f25f5f",
+            "#ffc20a",
+            "#2bca45"
+          ]
+        },
+        {
+          "name": "neon-rain",
+          "title": "Neon Rain",
+          "light": [
+            "#faf9fd",
+            "#161528",
+            "#c20f57",
+            "#6e31c4",
+            "#ce1c28",
+            "#b06707",
+            "#117e52"
+          ],
+          "dark": [
+            "#1c1c2e",
+            "#e6f1f4",
+            "#ff4281",
+            "#ae6ff6",
+            "#f3513f",
+            "#fabe19",
+            "#1ad17b"
+          ]
+        },
+        {
+          "name": "night-reef",
+          "title": "Night Reef",
+          "light": [
+            "#eff7f9",
+            "#0d242e",
+            "#0f798c",
+            "#5a48a8",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#15242f",
+            "#dff2f7",
+            "#3be8d4",
+            "#8a7cf7",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "nixos",
+          "title": "NixOS",
+          "light": [
+            "#ffffff",
+            "#131c2e",
+            "#365aa8",
+            "#2f76a8",
+            "#d56767",
+            "#db840a",
+            "#1eb455"
+          ],
+          "dark": [
+            "#182032",
+            "#e8eef9",
+            "#7eb9e4",
+            "#85a5eb",
+            "#f87171",
+            "#fddf47",
+            "#4ade80"
+          ]
+        },
+        {
+          "name": "nord",
+          "title": "Nord",
+          "light": [
+            "#ffffff",
+            "#2e3440",
+            "#5477a2",
+            "#8a5a82",
+            "#bf616b",
+            "#d08670",
+            "#a3be8c"
+          ],
+          "dark": [
+            "#383f4d",
+            "#eceff4",
+            "#88c1d0",
+            "#a785a0",
+            "#bf616b",
+            "#d08670",
+            "#a3be8c"
+          ]
+        },
+        {
+          "name": "opensuse",
+          "title": "openSUSE",
+          "light": [
+            "#ffffff",
+            "#122126",
+            "#3f7a12",
+            "#1c627a",
+            "#d56767",
+            "#d78f00",
+            "#40ad2f"
+          ],
+          "dark": [
+            "#17282f",
+            "#e7f3f0",
+            "#7ec42f",
+            "#35b3c9",
+            "#f87171",
+            "#facc15",
+            "#72ba25"
+          ]
+        },
+        {
+          "name": "paper-garden",
+          "title": "Paper Garden",
+          "light": [
+            "#f8f5ed",
+            "#26231c",
+            "#c45638",
+            "#b88328",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#292721",
+            "#f2ece0",
+            "#e87758",
+            "#e6b54c",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "paper-garden-kraft",
+          "title": "Paper Garden, Kraft",
+          "light": [
+            "#f0e8db",
+            "#292116",
+            "#b54c2c",
+            "#8c5b20",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#2c251d",
+            "#f0e4d0",
+            "#e37452",
+            "#deaf52",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "playstation",
+          "title": "PlayStation",
+          "light": [
+            "#f5f6f7",
+            "#1b1e25",
+            "#2a5cc8",
+            "#a8348d",
+            "#d94d62",
+            "#d18b00",
+            "#2eaa5e"
+          ],
+          "dark": [
+            "#262b34",
+            "#e9ecf3",
+            "#6f9dff",
+            "#e07ac8",
+            "#ff6075",
+            "#ffc65c",
+            "#5fd47e"
+          ]
+        },
+        {
+          "name": "plotter-tide",
+          "title": "Plotter Tide",
+          "light": [
+            "#f7f3ec",
+            "#172636",
+            "#1f548a",
+            "#2b7a78",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#1a2331",
+            "#e4ecf5",
+            "#6ba7e8",
+            "#56c7c1",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "plotter-tide-night",
+          "title": "Plotter Tide, Night",
+          "light": [
+            "#f1f5f9",
+            "#122030",
+            "#1c5894",
+            "#4f56a8",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#18202d",
+            "#e3edf7",
+            "#74b6f7",
+            "#8ea0f7",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "pop-os",
+          "title": "Pop!_OS",
+          "light": [
+            "#ffffff",
+            "#211d1a",
+            "#197985",
+            "#b86800",
+            "#d56767",
+            "#ef6e0c",
+            "#1eb455"
+          ],
+          "dark": [
+            "#252221",
+            "#f4f0eb",
+            "#48b8c7",
+            "#f5a423",
+            "#f87171",
+            "#faa41a",
+            "#4ade80"
+          ]
+        },
+        {
+          "name": "snow-pines",
+          "title": "Snow Pines",
+          "light": [
+            "#f3f7fa",
+            "#162430",
+            "#2b698a",
+            "#52658a",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#1b242f",
+            "#e6eff5",
+            "#88c1d0",
+            "#81a1c1",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "sweet",
+          "title": "Sweet",
+          "light": [
+            "#ffffff",
+            "#431547",
+            "#d91297",
+            "#8925d0",
+            "#e23653",
+            "#f2930d",
+            "#2bab60"
+          ],
+          "dark": [
+            "#331839",
+            "#fff5ff",
+            "#ff85ed",
+            "#cb7ef1",
+            "#ef6c6c",
+            "#faba4c",
+            "#69d38c"
+          ]
+        },
+        {
+          "name": "teletext-clouds",
+          "title": "Block Clouds",
+          "light": [
+            "#f2f5fc",
+            "#141d33",
+            "#1e57b8",
+            "#1b8585",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#181e33",
+            "#e8effa",
+            "#5ce6e6",
+            "#ff66cc",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "ubuntu",
+          "title": "Ubuntu",
+          "light": [
+            "#ffffff",
+            "#24161e",
+            "#c44014",
+            "#77216e",
+            "#e83247",
+            "#db840a",
+            "#1eb455"
+          ],
+          "dark": [
+            "#291c26",
+            "#f5edf1",
+            "#f06938",
+            "#c471b8",
+            "#f87171",
+            "#fbbe24",
+            "#4ade80"
+          ]
+        },
+        {
+          "name": "vector-range",
+          "title": "Vector Range",
+          "light": [
+            "#f1f9f4",
+            "#0e2618",
+            "#167a3e",
+            "#18707a",
+            "#df2033",
+            "#e19209",
+            "#239f50"
+          ],
+          "dark": [
+            "#132018",
+            "#d9f7e4",
+            "#39ff88",
+            "#38e8d9",
+            "#ea6674",
+            "#f5bd5c",
+            "#5ed491"
+          ]
+        },
+        {
+          "name": "warcraft",
+          "title": "Warcraft",
+          "light": [
+            "#f7f3ea",
+            "#231b10",
+            "#1f4aa0",
+            "#3f6f1c",
+            "#d22a33",
+            "#ce970b",
+            "#3da063"
+          ],
+          "dark": [
+            "#32251a",
+            "#f2e6cf",
+            "#e8b83f",
+            "#6f9ee8",
+            "#e8524a",
+            "#f0a62e",
+            "#7cc23f"
+          ]
+        },
+        {
+          "name": "zelda",
+          "title": "Zelda",
+          "light": [
+            "#f9fbf5",
+            "#1a2a17",
+            "#1d6b3f",
+            "#2a54a8",
+            "#d32e39",
+            "#cf8f11",
+            "#5da728"
+          ],
+          "dark": [
+            "#203827",
+            "#eef6e6",
+            "#f0c519",
+            "#7fc9e8",
+            "#e8615f",
+            "#e8a838",
+            "#6fd07a"
+          ]
+        },
+        {
+          "name": "zorin-os",
+          "title": "Zorin OS",
+          "light": [
+            "#ffffff",
+            "#121e2b",
+            "#0b74ba",
+            "#28739c",
+            "#d56767",
+            "#db840a",
+            "#1eb455"
+          ],
+          "dark": [
+            "#172333",
+            "#e8f1fa",
+            "#47b5f5",
+            "#7cc5f5",
+            "#f87171",
+            "#fbbe24",
+            "#4ade80"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tinted",
+      "title": "tinted-theming",
+      "version": "6bcdfe87",
+      "url": "https://github.com/Romboter/claude-desktop-extended-themes/releases/download/themes-1/tinted-6bcdfe87.zip",
+      "sha256": "6bcdfe872e8d1c4fe90a351289af4e28c1a9486ac56cc18b4601bb65dadfd5c8"
+    },
+    {
+      "id": "noctalia",
+      "title": "Noctalia",
+      "kind": "noctalia",
+      "repo": "noctalia-dev/community-palettes",
+      "commit": "e67cef010ca25723e4b810c83aabaa50ade2682d"
+    }
+  ]
+}
