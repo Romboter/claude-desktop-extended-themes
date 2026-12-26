@@ -7,9 +7,13 @@ Each theme is `themes/<name>/theme.json` with a `CHANGELOG.md`. `light` and `dar
 `H S% L%` values.
 
     node tests/build.test.js                       # check
-    node scripts/build.js <download-base-url>      # writes dist/claude-<sha8>.zip and dist/index.json
+    node scripts/build.js <download-base-url> <tinted schemes checkout>   # writes dist/*.zip and dist/index.json
+    node scripts/pins.js                           # move the commits in pins.json to the newest
     node scripts/import-fork.js <fork dir>         # regenerate themes/ from claude-desktop-extra
 
-To publish, upload the zip and copy `dist/index.json` over `index.json`.
+To publish, check out [tinted-theming/schemes](https://github.com/tinted-theming/schemes) at the commit in
+`pins.json`, build, upload both zips and copy `dist/index.json` over `index.json`. Schemes whose text is under
+4.5:1 on their background are left out. Noctalia's palettes are not republished: the index names a commit of
+`noctalia-dev/community-palettes`, and the app downloads it. A weekly workflow moves the pins in a pull request.
 
 MIT, see `LICENSE` and `NOTICE`.

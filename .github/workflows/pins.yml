@@ -1,0 +1,27 @@
+# Weekly: move the pinned commits and open a pull request. A person reviews it before the app sees it.
+name: pins
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  pins:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/pins.js
+      - name: Open a pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B pins
+          git commit -am "Move the pinned theme commits"
+          git push -f origin pins
+          gh pr view pins --json state -q .state | grep -q OPEN || gh pr create --head pins --title "Move the pinned theme commits" \
+            --body "Noctalia users see an update once this is merged. tinted-theming also needs a new build and upload: see README."

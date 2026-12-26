@@ -1,13 +1,15 @@
-// Zips every themes/<name>/ into dist/claude-<sha8>.zip (deterministic, so the hash is stable)
-// and writes dist/index.json for the app's download.
+// Zips every themes/<name>/ into dist/claude-<sha8>.zip, and the schemes of a tinted-theming checkout into
+// dist/tinted-<sha8>.zip (deterministic, so the hashes are stable), and writes dist/index.json for the app's
+// download. The index also pins the Noctalia commit from pins.json: the app downloads that repo itself.
 //
-//   node scripts/build.js <download-base-url>
+//   node scripts/build.js <download-base-url> <tinted-theming/schemes checkout, at the commit in pins.json>
 //
-// The bundle's url is <download-base-url>/claude-<sha8>.zip, e.g. a GitHub release's download path.
-// Copy dist/index.json over index.json once the zip is uploaded.
+// A bundle's url is <download-base-url>/<zip name>, e.g. a GitHub release's download path.
+// Copy dist/index.json over index.json once the zips are uploaded.
 //
 // zip() is copied from claude-desktop-extended-extensions/scripts/build.js.
 const fs = require("fs"), path = require("path"), zlib = require("zlib"), crypto = require("crypto");
+const { fromBase16 } = require("./convert");
 
 // Node has no zip writer. Every entry gets the same date (1980-01-01) and mode (0644).
 function zip(files) { // [[name, Buffer]]
@@ -54,7 +56,27 @@ function hex(hsl) {
   }).join("");
 }
 
-function build(dir, base = "") {
+const luminance = (hex) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
+  .map((c) => (c <= 0.04045 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)).reduce((s, c, i) => s + c * [0.2126, 0.7152, 0.0722][i], 0);
+const readable = ({ surface, text }) => {
+  const [low, high] = [luminance(surface), luminance(text)].sort((a, b) => a - b);
+  return (high + 0.05) / (low + 0.05) >= 4.5;
+};
+
+function bundle(id, title, files, base) {
+  const zipped = zip(files), sha256 = crypto.createHash("sha256").update(zipped).digest("hex"), version = sha256.slice(0, 8);
+  return { zip: zipped, source: { id, title, version, url: `${base}/${id}-${version}.zip`, sha256 } };
+}
+
+function tintedFiles(checkout) {
+  const schemes = ["base16", "base24"].flatMap((folder) => (fs.existsSync(path.join(checkout, folder)) ? fs.readdirSync(path.join(checkout, folder)) : [])
+    .filter((f) => /\.ya?ml$/i.test(f)).sort().map((f) => ({ file: folder + "/" + f, text: fs.readFileSync(path.join(checkout, folder, f), "utf8") })));
+  const themes = fromBase16(schemes).filter((t) => readable(t.light) && readable(t.dark)).sort((a, b) => (a.name < b.name ? -1 : 1));
+  if (!themes.length) throw new Error("no usable schemes in " + checkout);
+  return [["LICENSE.md", fs.readFileSync(path.join(checkout, "LICENSE"))], ...themes.map((t) => [`themes/${t.name}/theme.json`, Buffer.from(JSON.stringify(t))])];
+}
+
+function build(dir, base = "", checkout = "") {
   const files = [], themes = [];
   for (const name of fs.readdirSync(path.join(dir, "themes")).sort()) {
     const folder = `themes/${name}`, t = JSON.parse(fs.readFileSync(path.join(dir, folder, "theme.json"), "utf8"));
@@ -63,18 +85,22 @@ function build(dir, base = "") {
     const swatches = (mode) => ["--bg-000", "--text-000", "--accent-brand", "--accent-pro-100", "--danger-100", "--warning-100", "--success-100"].map((v) => (t[mode][v] ? hex(t[mode][v]) : "#3a3a46"));
     themes.push({ name, title: t.title, light: swatches("light"), dark: swatches("dark") });
   }
-  const zipped = zip(files), sha256 = crypto.createHash("sha256").update(zipped).digest("hex"), version = sha256.slice(0, 8);
-  const source = { id: "claude", title: "Claude Extended", version, url: `${base}/claude-${version}.zip`, sha256, themes };
-  return { zip: zipped, index: { version: 1, sources: [source] } };
+  const claude = bundle("claude", "Claude Extended", files, base);
+  const tinted = checkout ? bundle("tinted", "tinted-theming", tintedFiles(checkout), base) : null;
+  const pins = JSON.parse(fs.readFileSync(path.join(dir, "pins.json"), "utf8"));
+  const sources = [{ ...claude.source, themes }, ...(tinted ? [tinted.source] : []), { id: "noctalia", title: "Noctalia", kind: "noctalia", ...pins.noctalia }];
+  return { zip: claude.zip, tinted: tinted && tinted.zip, index: { version: 1, sources } };
 }
 
 module.exports = { build, zip, hex };
 if (require.main === module) {
-  if (!process.argv[2]) { console.error("usage: node scripts/build.js <download-base-url>"); process.exit(1); }
+  const [base, checkout] = process.argv.slice(2);
+  if (!checkout) { console.error("usage: node scripts/build.js <download-base-url> <tinted-theming checkout>"); process.exit(1); }
   const root = path.join(__dirname, ".."), dist = path.join(root, "dist");
-  const { zip: bytes, index } = build(root, process.argv[2].replace(/\/+$/, ""));
+  const { zip: bytes, tinted, index } = build(root, base.replace(/\/+$/, ""), checkout);
   fs.mkdirSync(dist, { recursive: true });
   fs.writeFileSync(path.join(dist, `claude-${index.sources[0].version}.zip`), bytes);
+  fs.writeFileSync(path.join(dist, `tinted-${index.sources[1].version}.zip`), tinted);
   fs.writeFileSync(path.join(dist, "index.json"), JSON.stringify(index, null, 2) + "\n");
   console.log(`built ${index.sources[0].themes.length} theme(s) into ${dist}`);
 }

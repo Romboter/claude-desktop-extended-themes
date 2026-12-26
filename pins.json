@@ -1,0 +1,10 @@
+{
+  "tinted": {
+    "repo": "tinted-theming/schemes",
+    "commit": "6f92e2d42f1ecff784a7a7b2e1dc9da00a97b8b6"
+  },
+  "noctalia": {
+    "repo": "noctalia-dev/community-palettes",
+    "commit": "e67cef010ca25723e4b810c83aabaa50ade2682d"
+  }
+}
