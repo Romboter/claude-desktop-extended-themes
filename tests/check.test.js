@@ -43,6 +43,7 @@ refused({ backdrop: { svg: "<svg><script/></svg>" } }, /<script> element/);
 refused({ backdrop: { svg: '<svg onload="x()"/>' } }, /event handler/);
 refused({ backdrop: { svg: '<svg><image href="https://x/y.png"/></svg>' } }, /remote or script link/);
 refused({ backdrop: { svg: '<svg><rect><animate attributeName="x"/></rect></svg>' } }, /animate with CSS/);
+refused({ backdrop: { svg: "<svg><style>@namespace x; body{}</style></svg>" } }, /at-rule in a style/);
 refused({ backdrop: "moon" }, /no scene called moon/);
 refused({ light: { ...few, text: "#aaaaaa" } }, /light: text on surface is .*needs 4\.5/);
 refused({ light: { ...few, overrides: { "--text-200": "0 0% 70%" } } }, /--text-200 on surface/);

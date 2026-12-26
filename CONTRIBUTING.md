@@ -176,6 +176,9 @@ Limits:
 - No `<script>`, `<foreignObject>`, `<a>`, `on...` attributes, or links to anything outside the file.
 - Animate with CSS in `<style>`, not `<animate>`, so it stops when animations are off. Slow movement; it sits behind
   text people are reading.
+- A `<style>` is held to the backdrop, so it is strict: write the tag bare (`<style>`), with no quotes, backslashes,
+  comments, `<` or `&` inside. The only at-rules are `@keyframes name` and `@media (prefers-reduced-motion: reduce)`,
+  and no selector may start with `~`, `+` or `|`. No `<!-- -->` comments anywhere in the SVG.
 - `id`s are shared with the whole page, so prefix yours (`harbor-sky`).
 - `glass.blur` is 0 to 24 pixels, `glass.opacity` 0.08 to 0.88.
 
