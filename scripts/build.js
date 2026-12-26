@@ -2,7 +2,9 @@
 // dist/tinted-<sha8>.zip (deterministic, so the hashes are stable), and writes dist/index.json for the app's
 // download. The index also pins the Noctalia commit from pins.json: the app downloads that repo itself.
 //
-//   node scripts/build.js <download-base-url> <tinted-theming/schemes checkout, at the commit in pins.json>
+//   node scripts/build.js <download-base-url> [tinted-theming/schemes checkout, at the commit in pins.json]
+//
+// Without the checkout there is no tinted bundle, which is how a repo of your own is built.
 //
 // A bundle's url is <download-base-url>/<zip name>, e.g. a GitHub release's download path.
 // Copy dist/index.json over index.json once the zips are uploaded.
@@ -63,6 +65,25 @@ const readable = ({ surface, text }) => {
   return (high + 0.05) / (low + 0.05) >= 4.5;
 };
 
+// A theme with its "extends" base underneath. load(name) returns a theme.json's content.
+function resolve(name, load, seen = []) {
+  const t = load(name);
+  if (!t.extends) return t;
+  if (seen.includes(name) || seen.length >= 8) throw new Error(name + ": extends goes in a circle or is too deep");
+  const base = resolve(t.extends.replace(/^claude\//, ""), load, [...seen, name]);
+  // a few-color mode is a whole palette, so it replaces the base's; variables go on top one by one
+  const mode = (m) => (t[m]?.surface !== undefined ? t[m] : { ...base[m], ...t[m] });
+  return { ...base, ...t, light: mode("light"), dark: mode("dark") };
+}
+
+// The catalog's seven swatch colors, from a full variable map or a few-color mode.
+const SWATCHES = [["--bg-000", "surface"], ["--text-000", "text"], ["--accent-brand", "accent"], ["--accent-pro-100", "pro"],
+  ["--danger-100", "danger"], ["--warning-100", "warning"], ["--success-100", "success"]];
+const swatches = (mode) => SWATCHES.map(([v, few]) => {
+  const given = mode[v] || mode.overrides?.[v];
+  return given ? hex(given) : mode[few] || "#3a3a46";
+});
+
 function bundle(id, title, files, base) {
   const zipped = zip(files), sha256 = crypto.createHash("sha256").update(zipped).digest("hex"), version = sha256.slice(0, 8);
   return { zip: zipped, source: { id, title, version, url: `${base}/${id}-${version}.zip`, sha256 } };
@@ -82,25 +103,26 @@ function build(dir, base = "", checkout = "") {
     const folder = `themes/${name}`, t = JSON.parse(fs.readFileSync(path.join(dir, folder, "theme.json"), "utf8"));
     if (t.name !== name || !/^[a-z0-9][a-z0-9_-]{0,63}$/i.test(name) || !t.version) throw new Error(name + ": theme.json needs name equal to its folder, and a version");
     for (const file of ["CHANGELOG.md", "theme.json"]) files.push([`${folder}/${file}`, fs.readFileSync(path.join(dir, folder, file))]);
-    const swatches = (mode) => ["--bg-000", "--text-000", "--accent-brand", "--accent-pro-100", "--danger-100", "--warning-100", "--success-100"].map((v) => (t[mode][v] ? hex(t[mode][v]) : "#3a3a46"));
-    themes.push({ name, title: t.title, light: swatches("light"), dark: swatches("dark") });
+    const full = resolve(name, (n) => JSON.parse(fs.readFileSync(path.join(dir, "themes", n, "theme.json"), "utf8")));
+    themes.push({ name, title: t.title, light: swatches(full.light), dark: swatches(full.dark) });
   }
   const claude = bundle("claude", "Claude Extended", files, base);
   const tinted = checkout ? bundle("tinted", "tinted-theming", tintedFiles(checkout), base) : null;
-  const pins = JSON.parse(fs.readFileSync(path.join(dir, "pins.json"), "utf8"));
-  const sources = [{ ...claude.source, themes }, ...(tinted ? [tinted.source] : []), { id: "noctalia", title: "Noctalia", kind: "noctalia", ...pins.noctalia }];
+  const pinsFile = path.join(dir, "pins.json"); // a repo of your own needs none
+  const pins = fs.existsSync(pinsFile) ? JSON.parse(fs.readFileSync(pinsFile, "utf8")) : null;
+  const sources = [{ ...claude.source, themes }, ...(tinted ? [tinted.source] : []), ...(pins ? [{ id: "noctalia", title: "Noctalia", kind: "noctalia", ...pins.noctalia }] : [])];
   return { zip: claude.zip, tinted: tinted && tinted.zip, index: { version: 1, sources } };
 }
 
-module.exports = { build, zip, hex };
+module.exports = { build, zip, hex, resolve };
 if (require.main === module) {
   const [base, checkout] = process.argv.slice(2);
-  if (!checkout) { console.error("usage: node scripts/build.js <download-base-url> <tinted-theming checkout>"); process.exit(1); }
+  if (!base) { console.error("usage: node scripts/build.js <download-base-url> [tinted-theming checkout]"); process.exit(1); }
   const root = path.join(__dirname, ".."), dist = path.join(root, "dist");
   const { zip: bytes, tinted, index } = build(root, base.replace(/\/+$/, ""), checkout);
   fs.mkdirSync(dist, { recursive: true });
   fs.writeFileSync(path.join(dist, `claude-${index.sources[0].version}.zip`), bytes);
-  fs.writeFileSync(path.join(dist, `tinted-${index.sources[1].version}.zip`), tinted);
+  if (tinted) fs.writeFileSync(path.join(dist, `tinted-${index.sources[1].version}.zip`), tinted);
   fs.writeFileSync(path.join(dist, "index.json"), JSON.stringify(index, null, 2) + "\n");
   console.log(`built ${index.sources[0].themes.length} theme(s) into ${dist}`);
 }
