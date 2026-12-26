@@ -1,0 +1,80 @@
+// Zips every themes/<name>/ into dist/claude-<sha8>.zip (deterministic, so the hash is stable)
+// and writes dist/index.json for the app's download.
+//
+//   node scripts/build.js <download-base-url>
+//
+// The bundle's url is <download-base-url>/claude-<sha8>.zip, e.g. a GitHub release's download path.
+// Copy dist/index.json over index.json once the zip is uploaded.
+//
+// zip() is copied from claude-desktop-extended-extensions/scripts/build.js.
+const fs = require("fs"), path = require("path"), zlib = require("zlib"), crypto = require("crypto");
+
+// Node has no zip writer. Every entry gets the same date (1980-01-01) and mode (0644).
+function zip(files) { // [[name, Buffer]]
+  const out = [], central = [];
+  let offset = 0;
+  for (const [name, data] of files) {
+    const nameBytes = Buffer.from(name), packed = zlib.deflateRawSync(data);
+    const common = Buffer.alloc(26); // fields that the local and the central header share
+    common.writeUInt16LE(20, 0); // version needed
+    common.writeUInt16LE(nameBytes.length === name.length ? 0 : 0x800, 2); // UTF-8 name
+    common.writeUInt16LE(8, 4); // deflate
+    common.writeUInt16LE(0x21, 8); // date; the time stays 0
+    common.writeUInt32LE(zlib.crc32(data), 10);
+    common.writeUInt32LE(packed.length, 14);
+    common.writeUInt32LE(data.length, 18);
+    common.writeUInt16LE(nameBytes.length, 22);
+    const local = Buffer.alloc(4), entry = Buffer.alloc(6), tail = Buffer.alloc(14);
+    local.writeUInt32LE(0x04034b50);
+    entry.writeUInt32LE(0x02014b50);
+    entry.writeUInt16LE(0x0314, 4); // made by: Unix, so the mode below counts
+    tail.writeUInt32LE(0o100644 * 0x10000, 6);
+    tail.writeUInt32LE(offset, 10);
+    out.push(local, common, nameBytes, packed);
+    central.push(entry, common, tail, nameBytes);
+    offset += 30 + nameBytes.length + packed.length;
+  }
+  const dir = Buffer.concat(central), end = Buffer.alloc(22);
+  end.writeUInt32LE(0x06054b50);
+  end.writeUInt16LE(files.length, 8);
+  end.writeUInt16LE(files.length, 10);
+  end.writeUInt32LE(dir.length, 12);
+  end.writeUInt32LE(offset, 16);
+  return Buffer.concat([...out, dir, end]);
+}
+
+// "H S% L%" (the value of a theme variable) to "#rrggbb".
+function hex(hsl) {
+  const m = /^\s*([\d.]+)\s+([\d.]+)%\s+([\d.]+)%\s*$/.exec(hsl);
+  if (!m) throw new Error("not an 'H S% L%' color: " + hsl);
+  const h = Number(m[1]), s = m[2] / 100, l = m[3] / 100, a = s * Math.min(l, 1 - l);
+  return "#" + [0, 8, 4].map((n) => {
+    const k = (n + h / 30) % 12;
+    return Math.round(255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1)))).toString(16).padStart(2, "0");
+  }).join("");
+}
+
+function build(dir, base = "") {
+  const files = [], themes = [];
+  for (const name of fs.readdirSync(path.join(dir, "themes")).sort()) {
+    const folder = `themes/${name}`, t = JSON.parse(fs.readFileSync(path.join(dir, folder, "theme.json"), "utf8"));
+    if (t.name !== name || !/^[a-z0-9][a-z0-9_-]{0,63}$/i.test(name) || !t.version) throw new Error(name + ": theme.json needs name equal to its folder, and a version");
+    for (const file of ["CHANGELOG.md", "theme.json"]) files.push([`${folder}/${file}`, fs.readFileSync(path.join(dir, folder, file))]);
+    const swatches = (mode) => ["--bg-000", "--text-000", "--accent-brand", "--accent-pro-100", "--danger-100", "--warning-100", "--success-100"].map((v) => (t[mode][v] ? hex(t[mode][v]) : "#3a3a46"));
+    themes.push({ name, title: t.title, light: swatches("light"), dark: swatches("dark") });
+  }
+  const zipped = zip(files), sha256 = crypto.createHash("sha256").update(zipped).digest("hex"), version = sha256.slice(0, 8);
+  const source = { id: "claude", title: "Claude Extended", version, url: `${base}/claude-${version}.zip`, sha256, themes };
+  return { zip: zipped, index: { version: 1, sources: [source] } };
+}
+
+module.exports = { build, zip, hex };
+if (require.main === module) {
+  if (!process.argv[2]) { console.error("usage: node scripts/build.js <download-base-url>"); process.exit(1); }
+  const root = path.join(__dirname, ".."), dist = path.join(root, "dist");
+  const { zip: bytes, index } = build(root, process.argv[2].replace(/\/+$/, ""));
+  fs.mkdirSync(dist, { recursive: true });
+  fs.writeFileSync(path.join(dist, `claude-${index.sources[0].version}.zip`), bytes);
+  fs.writeFileSync(path.join(dist, "index.json"), JSON.stringify(index, null, 2) + "\n");
+  console.log(`built ${index.sources[0].themes.length} theme(s) into ${dist}`);
+}

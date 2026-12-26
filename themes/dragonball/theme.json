@@ -1,0 +1,209 @@
+{
+  "name": "dragonball",
+  "title": "Dragon Ball",
+  "version": "1.0.0",
+  "author": "Patrick Jaja",
+  "repository": "https://github.com/patrickjaja/claude-desktop-extra",
+  "tags": [
+    "gaming"
+  ],
+  "light": {
+    "--bg-000": "0 0.0% 100.0%",
+    "--bg-100": "210 69.2% 94.9%",
+    "--bg-200": "210 69.2% 91.9%",
+    "--bg-300": "210 69.2% 89.3%",
+    "--bg-400": "210 69.2% 86.5%",
+    "--bg-500": "210 69.2% 83.0%",
+    "--text-000": "221 49.3% 14.7%",
+    "--text-100": "221 49.3% 14.7%",
+    "--text-200": "220 37.2% 26.2%",
+    "--text-300": "220 37.2% 26.2%",
+    "--text-400": "220 25.0% 37.6%",
+    "--text-500": "220 25.0% 37.6%",
+    "--accent-brand": "25 95.0% 39.0%",
+    "--accent-000": "25 95.0% 42.0%",
+    "--accent-100": "25 95.0% 39.0%",
+    "--accent-200": "25 95.0% 39.0%",
+    "--accent-900": "25 57.0% 90.0%",
+    "--accent-pro-000": "222 72.1% 46.5%",
+    "--accent-pro-100": "222 72.1% 43.5%",
+    "--accent-pro-200": "222 72.1% 43.5%",
+    "--accent-pro-900": "222 43.2% 90.0%",
+    "--brand-000": "25 95.0% 42.0%",
+    "--brand-100": "25 95.0% 39.0%",
+    "--brand-200": "25 95.0% 39.0%",
+    "--brand-900": "0 0% 0%",
+    "--border-100": "213 38.6% 26.0%",
+    "--border-200": "213 38.6% 26.0%",
+    "--border-300": "213 38.6% 26.0%",
+    "--border-400": "213 38.6% 26.0%",
+    "--danger-000": "350 81.4% 38.0%",
+    "--danger-100": "350 81.4% 50.0%",
+    "--danger-200": "350 81.4% 38.0%",
+    "--danger-900": "350 48.9% 90.0%",
+    "--warning-000": "41 87.3% 31.0%",
+    "--warning-100": "41 87.3% 43.0%",
+    "--warning-200": "41 87.3% 31.0%",
+    "--warning-900": "41 52.4% 90.0%",
+    "--success-000": "149 60.8% 28.0%",
+    "--success-100": "149 60.8% 40.0%",
+    "--success-200": "149 60.8% 28.0%",
+    "--success-900": "149 36.5% 90.0%",
+    "--oncolor-100": "0 0.0% 100.0%",
+    "--oncolor-200": "0 0.0% 100.0%",
+    "--oncolor-300": "0 0.0% 100.0%",
+    "--pictogram-100": "221 49.3% 14.7%",
+    "--pictogram-200": "220 37.2% 26.2%",
+    "--pictogram-300": "220 25.0% 37.6%",
+    "--pictogram-400": "210 69.2% 89.3%",
+    "--claude-accent-clay": "#c25405",
+    "--claude-foreground-color": "#131f38",
+    "--claude-background-color": "#e9f2fb",
+    "--claude-secondary-color": "#485878",
+    "--claude-border": "#c2540518",
+    "--claude-border-300": "#c2540530",
+    "--claude-border-300-more": "#c2540555",
+    "--claude-text-100": "#131f38",
+    "--claude-text-200": "#2a3a5c",
+    "--claude-text-400": "#485878",
+    "--claude-text-500": "#485878",
+    "--claude-description-text": "#2f4062"
+  },
+  "dark": {
+    "--bg-000": "226 25.4% 18.0%",
+    "--bg-100": "226 25.4% 13.1%",
+    "--bg-200": "226 25.4% 10.2%",
+    "--bg-300": "226 25.4% 7.7%",
+    "--bg-400": "226 25.4% 4.9%",
+    "--bg-500": "226 25.4% 2.5%",
+    "--text-000": "41 47.1% 93.3%",
+    "--text-100": "41 47.1% 93.3%",
+    "--text-200": "337 33.3% 85.4%",
+    "--text-300": "337 33.3% 85.4%",
+    "--text-400": "240 12.6% 73.5%",
+    "--text-500": "240 12.6% 73.5%",
+    "--accent-brand": "30 100.0% 55.1%",
+    "--accent-000": "30 100.0% 60.1%",
+    "--accent-100": "30 100.0% 55.1%",
+    "--accent-200": "30 100.0% 55.1%",
+    "--accent-900": "30 55.0% 24.0%",
+    "--accent-pro-000": "222 100.0% 72.8%",
+    "--accent-pro-100": "222 100.0% 67.8%",
+    "--accent-pro-200": "222 100.0% 67.8%",
+    "--accent-pro-900": "222 55.0% 24.0%",
+    "--brand-000": "30 100.0% 60.1%",
+    "--brand-100": "30 100.0% 55.1%",
+    "--brand-200": "30 100.0% 55.1%",
+    "--brand-900": "0 0% 0%",
+    "--border-100": "235 29.7% 74.0%",
+    "--border-200": "235 29.7% 74.0%",
+    "--border-300": "235 29.7% 74.0%",
+    "--border-400": "235 29.7% 74.0%",
+    "--danger-000": "350 100.0% 72.1%",
+    "--danger-100": "350 100.0% 65.1%",
+    "--danger-200": "350 100.0% 65.1%",
+    "--danger-900": "350 55.0% 24.0%",
+    "--warning-000": "45 100.0% 69.0%",
+    "--warning-100": "45 100.0% 62.0%",
+    "--warning-200": "45 100.0% 62.0%",
+    "--warning-900": "45 55.0% 24.0%",
+    "--success-000": "143 55.3% 66.6%",
+    "--success-100": "143 55.3% 59.6%",
+    "--success-200": "143 55.3% 59.6%",
+    "--success-900": "143 30.4% 24.0%",
+    "--oncolor-100": "27 100.0% 7.1%",
+    "--oncolor-200": "27 100.0% 7.1%",
+    "--oncolor-300": "27 100.0% 7.1%",
+    "--pictogram-100": "41 47.1% 93.3%",
+    "--pictogram-200": "337 33.3% 85.4%",
+    "--pictogram-300": "240 12.6% 73.5%",
+    "--pictogram-400": "226 25.4% 19.1%",
+    "--claude-accent-clay": "#ff8c1a",
+    "--claude-foreground-color": "#f6f1e6",
+    "--claude-background-color": "#191d2a",
+    "--claude-secondary-color": "#b3b3c4",
+    "--claude-border": "#ff8c1a18",
+    "--claude-border-300": "#ff8c1a30",
+    "--claude-border-300-more": "#ff8c1a55",
+    "--claude-text-100": "#f6f1e6",
+    "--claude-text-200": "#e6cdd7",
+    "--claude-text-400": "#b3b3c4",
+    "--claude-text-500": "#b3b3c4",
+    "--claude-description-text": "#dcc3da"
+  },
+  "spinner": {
+    "viewBox": "0 0 21 21",
+    "animation": "flip",
+    "paths": [
+      {
+        "d": "M8 0h5v1h-5ZM6 1h9v1h-9ZM4 2h2v1h-2ZM15 2h2v1h-2ZM3 3h2v1h-2ZM16 3h2v1h-2ZM2 4h2v1h-2ZM17 4h2v1h-2ZM2 5h1v1h-1ZM18 5h1v1h-1ZM1 6h1v1h-1ZM19 6h1v1h-1ZM1 7h1v1h-1ZM19 7h1v1h-1ZM0 8h2v1h-2ZM19 8h2v1h-2ZM0 9h2v1h-2ZM19 9h2v1h-2ZM0 10h2v1h-2ZM19 10h2v1h-2ZM0 11h2v1h-2ZM19 11h2v1h-2ZM0 12h2v1h-2ZM19 12h2v1h-2ZM1 13h1v1h-1ZM19 13h1v1h-1ZM1 14h1v1h-1ZM19 14h1v1h-1ZM2 15h1v1h-1ZM18 15h1v1h-1ZM2 16h2v1h-2ZM17 16h2v1h-2ZM3 17h2v1h-2ZM16 17h2v1h-2ZM4 18h2v1h-2ZM15 18h2v1h-2ZM6 19h9v1h-9ZM8 20h5v1h-5Z",
+        "fill": "#7a2e00"
+      },
+      {
+        "d": "M18 7h1v1h-1ZM17 8h2v1h-2ZM17 9h2v1h-2ZM17 10h2v1h-2ZM17 11h2v1h-2ZM16 12h3v1h-3ZM16 13h3v1h-3ZM15 14h4v1h-4ZM15 15h3v1h-3ZM12 16h5v1h-5ZM8 17h8v1h-8ZM7 18h8v1h-8Z",
+        "fill": "#c25405"
+      },
+      {
+        "d": "M12 2h3v1h-3ZM11 3h5v1h-5ZM10 4h7v1h-7ZM9 5h4v1h-4ZM14 5h4v1h-4ZM9 6h3v1h-3ZM15 6h4v1h-4ZM10 7h1v1h-1ZM16 7h2v1h-2ZM9 8h3v1h-3ZM15 8h2v1h-2ZM5 9h1v1h-1ZM7 9h1v1h-1ZM9 9h3v1h-3ZM13 9h1v1h-1ZM15 9h2v1h-2ZM4 10h13v1h-13ZM3 11h4v1h-4ZM8 11h5v1h-5ZM14 11h3v1h-3ZM2 12h4v1h-4ZM9 12h3v1h-3ZM15 12h1v1h-1ZM2 13h3v1h-3ZM10 13h1v1h-1ZM2 14h4v1h-4ZM9 14h3v1h-3ZM3 15h3v1h-3ZM7 15h1v1h-1ZM9 15h3v1h-3ZM13 15h1v1h-1ZM4 16h8v1h-8ZM5 17h3v1h-3ZM6 18h1v1h-1Z",
+        "fill": "#f57d0d"
+      },
+      {
+        "d": "M6 2h6v1h-6ZM7 3h4v1h-4ZM7 4h3v1h-3ZM6 5h1v1h-1ZM8 5h1v1h-1ZM2 6h1v1h-1ZM5 6h1v1h-1ZM2 7h3v1h-3ZM2 8h4v1h-4ZM2 9h3v1h-3ZM2 10h2v1h-2ZM2 11h1v1h-1Z",
+        "fill": "#ffb03a"
+      },
+      {
+        "d": "M6 3h1v1h-1ZM6 4h1v1h-1ZM5 5h1v1h-1ZM3 6h2v1h-2Z",
+        "fill": "#ffd166"
+      },
+      {
+        "d": "M5 3h1v1h-1ZM4 4h2v1h-2ZM3 5h2v1h-2Z",
+        "fill": "#ffffff"
+      },
+      {
+        "d": "M6 8h3v1h-3ZM12 8h3v1h-3ZM6 9h1v1h-1ZM8 9h1v1h-1ZM12 9h1v1h-1ZM14 9h1v1h-1ZM6 14h3v1h-3ZM12 14h3v1h-3ZM6 15h1v1h-1ZM8 15h1v1h-1ZM12 15h1v1h-1ZM14 15h1v1h-1Z",
+        "fill": "#8f1010"
+      },
+      {
+        "d": "M7 5h1v1h-1ZM13 5h1v1h-1ZM6 6h3v1h-3ZM12 6h3v1h-3ZM5 7h5v1h-5ZM11 7h5v1h-5ZM7 11h1v1h-1ZM13 11h1v1h-1ZM6 12h3v1h-3ZM12 12h3v1h-3ZM5 13h5v1h-5ZM11 13h5v1h-5Z",
+        "fill": "#e3242b"
+      }
+    ],
+    "paths2": [
+      {
+        "d": "M8 1h5v1h-5ZM6 2h9v1h-9ZM4 3h2v1h-2ZM15 3h2v1h-2ZM3 4h2v1h-2ZM16 4h2v1h-2ZM2 5h2v1h-2ZM17 5h2v1h-2ZM2 6h1v1h-1ZM18 6h1v1h-1ZM1 7h1v1h-1ZM19 7h1v1h-1ZM1 8h1v1h-1ZM19 8h1v1h-1ZM0 9h2v1h-2ZM19 9h2v1h-2ZM0 10h2v1h-2ZM19 10h2v1h-2ZM0 11h2v1h-2ZM19 11h2v1h-2ZM0 12h2v1h-2ZM19 12h2v1h-2ZM0 13h2v1h-2ZM19 13h2v1h-2ZM1 14h1v1h-1ZM19 14h1v1h-1ZM1 15h1v1h-1ZM19 15h1v1h-1ZM2 16h1v1h-1ZM18 16h1v1h-1ZM2 17h2v1h-2ZM17 17h2v1h-2ZM3 18h2v1h-2ZM16 18h2v1h-2ZM4 19h2v1h-2ZM15 19h2v1h-2ZM6 20h9v1h-9Z",
+        "fill": "#7a2e00"
+      },
+      {
+        "d": "M18 8h1v1h-1ZM17 9h2v1h-2ZM17 10h2v1h-2ZM17 11h2v1h-2ZM17 12h2v1h-2ZM16 13h3v1h-3ZM16 14h3v1h-3ZM15 15h4v1h-4ZM15 16h3v1h-3ZM12 17h5v1h-5ZM8 18h8v1h-8ZM7 19h8v1h-8Z",
+        "fill": "#c25405"
+      },
+      {
+        "d": "M12 3h3v1h-3ZM11 4h5v1h-5ZM10 5h7v1h-7ZM9 6h4v1h-4ZM14 6h4v1h-4ZM9 7h3v1h-3ZM15 7h4v1h-4ZM10 8h1v1h-1ZM16 8h2v1h-2ZM9 9h3v1h-3ZM15 9h2v1h-2ZM5 10h1v1h-1ZM7 10h1v1h-1ZM9 10h3v1h-3ZM13 10h1v1h-1ZM15 10h2v1h-2ZM4 11h13v1h-13ZM3 12h4v1h-4ZM8 12h5v1h-5ZM14 12h3v1h-3ZM2 13h4v1h-4ZM9 13h3v1h-3ZM15 13h1v1h-1ZM2 14h3v1h-3ZM10 14h1v1h-1ZM2 15h4v1h-4ZM9 15h3v1h-3ZM3 16h3v1h-3ZM7 16h1v1h-1ZM9 16h3v1h-3ZM13 16h1v1h-1ZM4 17h8v1h-8ZM5 18h3v1h-3ZM6 19h1v1h-1Z",
+        "fill": "#f57d0d"
+      },
+      {
+        "d": "M6 3h6v1h-6ZM8 4h3v1h-3ZM7 5h3v1h-3ZM6 6h1v1h-1ZM8 6h1v1h-1ZM2 7h2v1h-2ZM5 7h1v1h-1ZM2 8h3v1h-3ZM2 9h4v1h-4ZM2 10h3v1h-3ZM2 11h2v1h-2ZM2 12h1v1h-1Z",
+        "fill": "#ffb03a"
+      },
+      {
+        "d": "M5 4h3v1h-3ZM6 5h1v1h-1ZM5 6h1v1h-1ZM4 7h1v1h-1Z",
+        "fill": "#ffd166"
+      },
+      {
+        "d": "M4 5h2v1h-2ZM3 6h2v1h-2Z",
+        "fill": "#ffffff"
+      },
+      {
+        "d": "M6 9h3v1h-3ZM12 9h3v1h-3ZM6 10h1v1h-1ZM8 10h1v1h-1ZM12 10h1v1h-1ZM14 10h1v1h-1ZM6 15h3v1h-3ZM12 15h3v1h-3ZM6 16h1v1h-1ZM8 16h1v1h-1ZM12 16h1v1h-1ZM14 16h1v1h-1Z",
+        "fill": "#8f1010"
+      },
+      {
+        "d": "M7 6h1v1h-1ZM13 6h1v1h-1ZM6 7h3v1h-3ZM12 7h3v1h-3ZM5 8h5v1h-5ZM11 8h5v1h-5ZM7 12h1v1h-1ZM13 12h1v1h-1ZM6 13h3v1h-3ZM12 13h3v1h-3ZM5 14h5v1h-5ZM11 14h5v1h-5Z",
+        "fill": "#e3242b"
+      }
+    ]
+  },
+  "backdrop": {
+    "scene": "dragonball"
+  }
+}

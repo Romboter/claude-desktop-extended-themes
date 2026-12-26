@@ -1,0 +1,8 @@
+The themes in themes/ are imported from claude-desktop-extra (https://github.com/patrickjaja/claude-desktop-extra),
+MIT License, Copyright (c) 2026 Patrick Jaja. See LICENSE.
+
+The 20 scene themes are based on the scenes in Anthropic's theme-examples plugin, Apache License 2.0
+(https://www.apache.org/licenses/LICENSE-2.0), as recorded in claude-desktop-extra's source.
+
+Product, game and distribution names are trademarks of their owners. These themes are not affiliated with
+or endorsed by them.

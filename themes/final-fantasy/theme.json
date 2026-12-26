@@ -1,0 +1,205 @@
+{
+  "name": "final-fantasy",
+  "title": "Final Fantasy",
+  "version": "1.0.0",
+  "author": "Patrick Jaja",
+  "repository": "https://github.com/patrickjaja/claude-desktop-extra",
+  "tags": [
+    "gaming"
+  ],
+  "light": {
+    "--bg-000": "44 52.0% 95.8%",
+    "--bg-100": "44 52.0% 90.2%",
+    "--bg-200": "44 52.0% 87.2%",
+    "--bg-300": "44 52.0% 84.6%",
+    "--bg-400": "44 52.0% 81.8%",
+    "--bg-500": "44 52.0% 78.3%",
+    "--text-000": "42 31.3% 12.5%",
+    "--text-100": "42 31.3% 12.5%",
+    "--text-200": "42 29.1% 22.6%",
+    "--text-300": "42 29.1% 22.6%",
+    "--text-400": "41 26.9% 32.7%",
+    "--text-500": "41 26.9% 32.7%",
+    "--accent-brand": "227 62.5% 34.5%",
+    "--accent-000": "227 62.5% 37.5%",
+    "--accent-100": "227 62.5% 34.5%",
+    "--accent-200": "227 62.5% 34.5%",
+    "--accent-900": "227 37.5% 90.0%",
+    "--accent-pro-000": "41 79.2% 33.2%",
+    "--accent-pro-100": "41 79.2% 30.2%",
+    "--accent-pro-200": "41 79.2% 30.2%",
+    "--accent-pro-900": "41 47.5% 90.0%",
+    "--brand-000": "227 62.5% 37.5%",
+    "--brand-100": "227 62.5% 34.5%",
+    "--brand-200": "227 62.5% 34.5%",
+    "--brand-900": "0 0% 0%",
+    "--border-100": "39 26.1% 26.0%",
+    "--border-200": "39 26.1% 26.0%",
+    "--border-300": "39 26.1% 26.0%",
+    "--border-400": "39 26.1% 26.0%",
+    "--danger-000": "355 67.3% 38.4%",
+    "--danger-100": "355 67.3% 50.4%",
+    "--danger-200": "355 67.3% 38.4%",
+    "--danger-900": "355 40.4% 90.0%",
+    "--warning-000": "39 83.3% 30.6%",
+    "--warning-100": "39 83.3% 42.6%",
+    "--warning-200": "39 83.3% 30.6%",
+    "--warning-900": "39 50.0% 90.0%",
+    "--success-000": "144 44.2% 30.2%",
+    "--success-100": "144 44.2% 42.2%",
+    "--success-200": "144 44.2% 30.2%",
+    "--success-900": "144 26.5% 90.0%",
+    "--oncolor-100": "0 0.0% 100.0%",
+    "--oncolor-200": "0 0.0% 100.0%",
+    "--oncolor-300": "0 0.0% 100.0%",
+    "--pictogram-100": "42 31.3% 12.5%",
+    "--pictogram-200": "42 29.1% 22.6%",
+    "--pictogram-300": "41 26.9% 32.7%",
+    "--pictogram-400": "44 52.0% 84.6%",
+    "--claude-accent-clay": "#21398f",
+    "--claude-foreground-color": "#2a2416",
+    "--claude-background-color": "#f3ecd9",
+    "--claude-secondary-color": "#6a5c3d",
+    "--claude-border": "#21398f18",
+    "--claude-border-300": "#21398f30",
+    "--claude-border-300-more": "#21398f55",
+    "--claude-text-100": "#2a2416",
+    "--claude-text-200": "#4b4029",
+    "--claude-text-400": "#6a5c3d",
+    "--claude-text-500": "#6a5c3d",
+    "--claude-description-text": "#51462d"
+  },
+  "dark": {
+    "--bg-000": "227 62.8% 21.8%",
+    "--bg-100": "227 62.8% 16.9%",
+    "--bg-200": "227 62.8% 13.9%",
+    "--bg-300": "227 62.8% 11.4%",
+    "--bg-400": "227 62.8% 8.6%",
+    "--bg-500": "227 62.8% 6.2%",
+    "--text-000": "0 0.0% 100.0%",
+    "--text-100": "0 0.0% 100.0%",
+    "--text-200": "0 16.2% 91.8%",
+    "--text-300": "0 16.2% 91.8%",
+    "--text-400": "224 40.4% 79.6%",
+    "--text-500": "224 40.4% 79.6%",
+    "--accent-brand": "42 82.8% 65.9%",
+    "--accent-000": "42 82.8% 70.9%",
+    "--accent-100": "42 82.8% 65.9%",
+    "--accent-200": "42 82.8% 65.9%",
+    "--accent-900": "42 45.5% 24.0%",
+    "--accent-pro-000": "223 61.3% 81.7%",
+    "--accent-pro-100": "223 61.3% 76.7%",
+    "--accent-pro-200": "223 61.3% 76.7%",
+    "--accent-pro-900": "223 33.7% 24.0%",
+    "--brand-000": "42 82.8% 70.9%",
+    "--brand-100": "42 82.8% 65.9%",
+    "--brand-200": "42 82.8% 65.9%",
+    "--brand-900": "0 0% 0%",
+    "--border-100": "224 27.1% 74.0%",
+    "--border-200": "224 27.1% 74.0%",
+    "--border-300": "224 27.1% 74.0%",
+    "--border-400": "224 27.1% 74.0%",
+    "--danger-000": "0 100.0% 78.0%",
+    "--danger-100": "0 100.0% 71.0%",
+    "--danger-200": "0 100.0% 71.0%",
+    "--danger-900": "0 55.0% 24.0%",
+    "--warning-000": "42 100.0% 77.0%",
+    "--warning-100": "42 100.0% 70.0%",
+    "--warning-200": "42 100.0% 70.0%",
+    "--warning-900": "42 55.0% 24.0%",
+    "--success-000": "141 57.1% 75.0%",
+    "--success-100": "141 57.1% 68.0%",
+    "--success-200": "141 57.1% 68.0%",
+    "--success-900": "141 31.4% 24.0%",
+    "--oncolor-100": "43 67.7% 6.1%",
+    "--oncolor-200": "43 67.7% 6.1%",
+    "--oncolor-300": "43 67.7% 6.1%",
+    "--pictogram-100": "0 0.0% 100.0%",
+    "--pictogram-200": "0 16.2% 91.8%",
+    "--pictogram-300": "224 40.4% 79.6%",
+    "--pictogram-400": "227 62.8% 22.9%",
+    "--claude-accent-clay": "#f0c460",
+    "--claude-foreground-color": "#ffffff",
+    "--claude-background-color": "#101c46",
+    "--claude-secondary-color": "#b6c1e0",
+    "--claude-border": "#f0c46018",
+    "--claude-border-300": "#f0c46030",
+    "--claude-border-300-more": "#f0c46055",
+    "--claude-text-100": "#ffffff",
+    "--claude-text-200": "#eee7e7",
+    "--claude-text-400": "#b6c1e0",
+    "--claude-text-500": "#b6c1e0",
+    "--claude-description-text": "#e7d8d8"
+  },
+  "spinner": {
+    "viewBox": "0 0 18 22",
+    "animation": "flip",
+    "paths": [
+      {
+        "d": "M12 0H15V1H12ZM11 1H12V2H11ZM15 1H16V3H15ZM10 2H11V3H10ZM9 3H10V4H9ZM14 3H15V4H14ZM7 4H9V5H7ZM13 4H14V6H13ZM4 5H7V6H4ZM2 6H4V7H2ZM14 6H15V7H14ZM1 7H2V8H1ZM15 7H16V8H15ZM2 8H3V9H2ZM13 8H15V9H13ZM3 9H13V10H3ZM4 10H5V14H4ZM7 10H9V13H7ZM11 10H12V14H11ZM5 12H7V13H5ZM9 12H11V13H9ZM3 14H4V16H3ZM12 14H13V16H12ZM2 16H3V19H2ZM13 16H14V19H13ZM1 19H2V20H1ZM14 19H15V20H14ZM2 20H3V21H2ZM5 20H11V21H5ZM13 20H14V21H13ZM3 21H5V22H3ZM11 21H13V22H11Z",
+        "fill": "#150f22"
+      },
+      {
+        "d": "M14 2H15V3H14ZM13 3H14V4H13ZM12 4H13V9H12ZM13 6H14V8H13ZM14 7H15V8H14ZM3 8H12V9H3Z",
+        "fill": "#96590f"
+      },
+      {
+        "d": "M12 1H15V2H12ZM11 2H14V3H11ZM10 3H13V4H10ZM9 4H12V8H9ZM7 5H9V8H7ZM4 6H7V8H4ZM2 7H4V8H2Z",
+        "fill": "#e29a1c"
+      },
+      {
+        "d": "M5 13H10V16H5ZM4 14H5V20H4ZM10 14H11V20H10ZM3 16H4V20H3ZM5 16H6V20H5ZM11 16H12V20H11ZM6 17H10V20H6ZM2 19H3V20H2ZM12 19H13V20H12Z",
+        "fill": "#46bdf5"
+      },
+      {
+        "d": "M10 13H11V14H10ZM11 14H12V16H11ZM12 16H13V19H12ZM13 19H14V20H13Z",
+        "fill": "#1f7fc4"
+      },
+      {
+        "d": "M6 16H10V17H6ZM3 20H5V21H3ZM11 20H13V21H11Z",
+        "fill": "#f5c542"
+      },
+      {
+        "d": "M5 10H7V12H5ZM9 10H11V12H9Z",
+        "fill": "#ffe066"
+      }
+    ],
+    "paths2": [
+      {
+        "d": "M12 0H15V1H12ZM11 1H12V2H11ZM15 1H16V3H15ZM10 2H11V3H10ZM9 3H10V4H9ZM14 3H15V4H14ZM7 4H9V5H7ZM13 4H14V6H13ZM4 5H7V6H4ZM2 6H4V7H2ZM14 6H15V7H14ZM1 7H2V8H1ZM15 7H16V8H15ZM2 8H3V9H2ZM13 8H15V9H13ZM3 9H13V10H3ZM4 10H5V14H4ZM7 10H9V13H7ZM11 10H12V14H11ZM5 12H7V13H5ZM9 12H11V13H9ZM3 14H4V16H3ZM12 14H13V16H12ZM2 16H3V19H2ZM13 16H14V19H13ZM1 19H2V20H1ZM14 19H15V20H14ZM2 20H4V21H2ZM6 20H10V21H6ZM12 20H14V21H12ZM4 21H6V22H4ZM10 21H12V22H10Z",
+        "fill": "#150f22"
+      },
+      {
+        "d": "M14 2H15V3H14ZM13 3H14V4H13ZM12 4H13V9H12ZM13 6H14V8H13ZM14 7H15V8H14ZM3 8H12V9H3Z",
+        "fill": "#96590f"
+      },
+      {
+        "d": "M12 1H15V2H12ZM11 2H14V3H11ZM10 3H13V4H10ZM9 4H12V8H9ZM7 5H9V8H7ZM4 6H7V8H4ZM2 7H4V8H2Z",
+        "fill": "#e29a1c"
+      },
+      {
+        "d": "M5 13H10V16H5ZM4 14H5V20H4ZM10 14H11V20H10ZM3 16H4V20H3ZM5 16H6V20H5ZM11 16H12V20H11ZM6 17H10V20H6ZM2 19H3V20H2ZM12 19H13V20H12Z",
+        "fill": "#46bdf5"
+      },
+      {
+        "d": "M10 13H11V14H10ZM11 14H12V16H11ZM12 16H13V19H12ZM13 19H14V20H13Z",
+        "fill": "#1f7fc4"
+      },
+      {
+        "d": "M6 16H10V17H6ZM4 20H6V21H4ZM10 20H12V21H10Z",
+        "fill": "#f5c542"
+      },
+      {
+        "d": "M5 10H7V12H5ZM9 10H11V12H9Z",
+        "fill": "#fff6c8"
+      },
+      {
+        "d": "M2 3H3V6H2ZM1 4H2V5H1ZM3 4H4V5H3ZM14 13H15V16H14ZM13 14H14V15H13ZM15 14H16V15H15Z",
+        "fill": "#efae24"
+      }
+    ]
+  },
+  "backdrop": {
+    "scene": "final-fantasy"
+  }
+}

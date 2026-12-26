@@ -1,0 +1,225 @@
+{
+  "name": "gameboy",
+  "title": "Game Boy",
+  "version": "1.0.0",
+  "author": "Patrick Jaja",
+  "repository": "https://github.com/patrickjaja/claude-desktop-extra",
+  "tags": [
+    "gaming"
+  ],
+  "light": {
+    "--bg-000": "43 16.7% 89.1%",
+    "--bg-100": "43 16.7% 83.5%",
+    "--bg-200": "43 16.7% 80.6%",
+    "--bg-300": "43 16.7% 77.9%",
+    "--bg-400": "43 16.7% 75.1%",
+    "--bg-500": "43 16.7% 71.6%",
+    "--text-000": "42 15.2% 12.9%",
+    "--text-100": "42 15.2% 12.9%",
+    "--text-200": "42 13.6% 22.7%",
+    "--text-300": "42 13.6% 22.7%",
+    "--text-400": "42 12.0% 32.5%",
+    "--text-500": "42 12.0% 32.5%",
+    "--accent-brand": "333 66.3% 38.4%",
+    "--accent-000": "333 66.3% 41.4%",
+    "--accent-100": "333 66.3% 38.4%",
+    "--accent-200": "333 66.3% 38.4%",
+    "--accent-900": "333 39.8% 90.0%",
+    "--accent-pro-000": "238 49.5% 43.4%",
+    "--accent-pro-100": "238 49.5% 40.4%",
+    "--accent-pro-200": "238 49.5% 40.4%",
+    "--accent-pro-900": "238 29.7% 90.0%",
+    "--brand-000": "333 66.3% 41.4%",
+    "--brand-100": "333 66.3% 38.4%",
+    "--brand-200": "333 66.3% 38.4%",
+    "--brand-900": "0 0% 0%",
+    "--border-100": "40 12.0% 26.0%",
+    "--border-200": "40 12.0% 26.0%",
+    "--border-300": "40 12.0% 26.0%",
+    "--border-400": "40 12.0% 26.0%",
+    "--danger-000": "351 76.4% 39.8%",
+    "--danger-100": "351 76.4% 51.8%",
+    "--danger-200": "351 76.4% 39.8%",
+    "--danger-900": "351 45.8% 90.0%",
+    "--warning-000": "43 100.0% 28.0%",
+    "--warning-100": "43 100.0% 40.0%",
+    "--warning-200": "43 100.0% 28.0%",
+    "--warning-900": "43 60.0% 90.0%",
+    "--success-000": "90 75.4% 23.9%",
+    "--success-100": "90 75.4% 35.9%",
+    "--success-200": "90 75.4% 23.9%",
+    "--success-900": "90 45.2% 90.0%",
+    "--oncolor-100": "0 0.0% 100.0%",
+    "--oncolor-200": "0 0.0% 100.0%",
+    "--oncolor-300": "0 0.0% 100.0%",
+    "--pictogram-100": "42 15.2% 12.9%",
+    "--pictogram-200": "42 13.6% 22.7%",
+    "--pictogram-300": "42 12.0% 32.5%",
+    "--pictogram-400": "43 16.7% 77.9%",
+    "--claude-accent-clay": "#a3215c",
+    "--claude-foreground-color": "#26231c",
+    "--claude-background-color": "#dcd8ce",
+    "--claude-secondary-color": "#5d5749",
+    "--claude-border": "#a3215c18",
+    "--claude-border-300": "#a3215c30",
+    "--claude-border-300-more": "#a3215c55",
+    "--claude-text-100": "#26231c",
+    "--claude-text-200": "#423d32",
+    "--claude-text-400": "#5d5749",
+    "--claude-text-500": "#5d5749",
+    "--claude-description-text": "#474237"
+  },
+  "dark": {
+    "--bg-000": "120 58.3% 13.0%",
+    "--bg-100": "120 58.3% 9.4%",
+    "--bg-200": "120 58.3% 7.2%",
+    "--bg-300": "120 58.3% 5.5%",
+    "--bg-400": "120 58.3% 3.4%",
+    "--bg-500": "120 58.3% 1.6%",
+    "--text-000": "71 85.2% 39.8%",
+    "--text-100": "71 85.2% 39.8%",
+    "--text-200": "72 84.7% 38.5%",
+    "--text-300": "72 84.7% 38.5%",
+    "--text-400": "73 84.0% 36.7%",
+    "--text-500": "73 84.0% 36.7%",
+    "--accent-brand": "71 85.2% 39.8%",
+    "--accent-000": "71 85.2% 44.8%",
+    "--accent-100": "71 85.2% 39.8%",
+    "--accent-200": "71 85.2% 39.8%",
+    "--accent-900": "71 46.9% 24.0%",
+    "--accent-pro-000": "74 77.3% 39.5%",
+    "--accent-pro-100": "74 77.3% 34.5%",
+    "--accent-pro-200": "74 77.3% 34.5%",
+    "--accent-pro-900": "74 42.5% 24.0%",
+    "--brand-000": "71 85.2% 44.8%",
+    "--brand-100": "71 85.2% 39.8%",
+    "--brand-200": "71 85.2% 39.8%",
+    "--brand-900": "0 0% 0%",
+    "--border-100": "88 45.0% 74.0%",
+    "--border-200": "88 45.0% 74.0%",
+    "--border-300": "88 45.0% 74.0%",
+    "--border-400": "88 45.0% 74.0%",
+    "--danger-000": "20 66.7% 61.1%",
+    "--danger-100": "20 66.7% 54.1%",
+    "--danger-200": "20 66.7% 54.1%",
+    "--danger-900": "20 36.7% 24.0%",
+    "--warning-000": "47 68.1% 57.8%",
+    "--warning-100": "47 68.1% 50.8%",
+    "--warning-200": "47 68.1% 50.8%",
+    "--warning-900": "47 37.5% 24.0%",
+    "--success-000": "73 84.0% 43.7%",
+    "--success-100": "73 84.0% 36.7%",
+    "--success-200": "73 84.0% 36.7%",
+    "--success-900": "73 46.2% 24.0%",
+    "--oncolor-100": "120 57.7% 13.9%",
+    "--oncolor-200": "120 57.7% 13.9%",
+    "--oncolor-300": "120 57.7% 13.9%",
+    "--pictogram-100": "71 85.2% 39.8%",
+    "--pictogram-200": "72 84.7% 38.5%",
+    "--pictogram-300": "73 84.0% 36.7%",
+    "--pictogram-400": "120 58.3% 15.4%",
+    "--claude-accent-clay": "#9bbc0f",
+    "--claude-foreground-color": "#9bbc0f",
+    "--claude-background-color": "#0a260a",
+    "--claude-secondary-color": "#8bac0f",
+    "--claude-border": "#9bbc0f18",
+    "--claude-border-300": "#9bbc0f30",
+    "--claude-border-300-more": "#9bbc0f55",
+    "--claude-text-100": "#9bbc0f",
+    "--claude-text-200": "#95b60f",
+    "--claude-text-400": "#8bac0f",
+    "--claude-text-500": "#8bac0f",
+    "--claude-description-text": "#91b20f"
+  },
+  "spinner": {
+    "viewBox": "0 0 14 22",
+    "animation": "flip",
+    "paths": [
+      {
+        "d": "M2 0h10v1h-10ZM1 1h12v1h-12ZM0 2h14v1h-14ZM0 3h14v1h-14ZM0 4h14v1h-14ZM0 5h14v1h-14ZM0 6h14v1h-14ZM0 7h14v1h-14ZM0 8h14v1h-14ZM0 9h14v1h-14ZM0 10h14v1h-14ZM0 11h14v1h-14ZM0 12h14v1h-14ZM0 13h14v1h-14ZM0 14h14v1h-14ZM0 15h14v1h-14ZM0 16h14v1h-14ZM0 17h14v1h-14ZM0 18h13v1h-13ZM0 19h13v1h-13ZM0 20h12v1h-12ZM1 21h10v1h-10Z",
+        "fill": "#20231b"
+      },
+      {
+        "d": "M3 1h8v1h-8ZM2 2h10v1h-10ZM1 3h12v1h-12ZM1 4h12v1h-12ZM1 5h12v1h-12ZM1 6h12v1h-12ZM1 7h12v1h-12ZM1 8h12v1h-12ZM1 9h12v1h-12ZM1 10h12v1h-12ZM1 11h12v1h-12ZM1 12h12v1h-12ZM1 13h12v1h-12ZM1 14h12v1h-12ZM1 15h12v1h-12ZM1 16h12v1h-12ZM1 17h11v1h-11ZM1 18h11v1h-11ZM1 19h10v1h-10ZM2 20h8v1h-8Z",
+        "fill": "#cac6b6"
+      },
+      {
+        "d": "M2 3h10v1h-10ZM2 4h10v1h-10ZM2 5h10v1h-10ZM2 6h10v1h-10ZM2 7h10v1h-10ZM2 8h10v1h-10ZM2 9h10v1h-10Z",
+        "fill": "#5b5a63"
+      },
+      {
+        "d": "M4 4h6v1h-6ZM4 5h6v1h-6ZM4 6h6v1h-6ZM4 7h6v1h-6ZM4 8h6v1h-6Z",
+        "fill": "#9bbc0f"
+      },
+      {
+        "d": "M5 5h4v1h-4Z",
+        "fill": "#0f380f"
+      },
+      {
+        "d": "M3 1h3v1h-3ZM3 11h7v1h-7ZM3 17h2v1h-2ZM6 17h2v1h-2Z",
+        "fill": "#4d4d58"
+      },
+      {
+        "d": "M9 17h1v1h-1ZM9 18h1v1h-1ZM9 19h1v1h-1ZM11 17h1v1h-1ZM11 18h1v1h-1Z",
+        "fill": "#7b7869"
+      },
+      {
+        "d": "M3 13h2v1h-2ZM3 14h2v1h-2ZM3 15h2v1h-2ZM3 16h2v1h-2ZM2 14h4v1h-4ZM2 15h4v1h-4Z",
+        "fill": "#33333a"
+      },
+      {
+        "d": "M10 13h2v1h-2ZM10 14h2v1h-2ZM7 14h2v1h-2ZM7 15h2v1h-2Z",
+        "fill": "#a3215c"
+      },
+      {
+        "d": "M2 6h1v1h-1Z",
+        "fill": "#f0564e"
+      }
+    ],
+    "paths2": [
+      {
+        "d": "M2 0h10v1h-10ZM1 1h12v1h-12ZM0 2h14v1h-14ZM0 3h14v1h-14ZM0 4h14v1h-14ZM0 5h14v1h-14ZM0 6h14v1h-14ZM0 7h14v1h-14ZM0 8h14v1h-14ZM0 9h14v1h-14ZM0 10h14v1h-14ZM0 11h14v1h-14ZM0 12h14v1h-14ZM0 13h14v1h-14ZM0 14h14v1h-14ZM0 15h14v1h-14ZM0 16h14v1h-14ZM0 17h14v1h-14ZM0 18h13v1h-13ZM0 19h13v1h-13ZM0 20h12v1h-12ZM1 21h10v1h-10Z",
+        "fill": "#20231b"
+      },
+      {
+        "d": "M3 1h8v1h-8ZM2 2h10v1h-10ZM1 3h12v1h-12ZM1 4h12v1h-12ZM1 5h12v1h-12ZM1 6h12v1h-12ZM1 7h12v1h-12ZM1 8h12v1h-12ZM1 9h12v1h-12ZM1 10h12v1h-12ZM1 11h12v1h-12ZM1 12h12v1h-12ZM1 13h12v1h-12ZM1 14h12v1h-12ZM1 15h12v1h-12ZM1 16h12v1h-12ZM1 17h11v1h-11ZM1 18h11v1h-11ZM1 19h10v1h-10ZM2 20h8v1h-8Z",
+        "fill": "#cac6b6"
+      },
+      {
+        "d": "M2 3h10v1h-10ZM2 4h10v1h-10ZM2 5h10v1h-10ZM2 6h10v1h-10ZM2 7h10v1h-10ZM2 8h10v1h-10ZM2 9h10v1h-10Z",
+        "fill": "#5b5a63"
+      },
+      {
+        "d": "M4 4h6v1h-6ZM4 5h6v1h-6ZM4 6h6v1h-6ZM4 7h6v1h-6ZM4 8h6v1h-6Z",
+        "fill": "#9bbc0f"
+      },
+      {
+        "d": "M5 7h4v1h-4Z",
+        "fill": "#0f380f"
+      },
+      {
+        "d": "M3 1h3v1h-3ZM3 11h7v1h-7ZM3 17h2v1h-2ZM6 17h2v1h-2Z",
+        "fill": "#4d4d58"
+      },
+      {
+        "d": "M9 17h1v1h-1ZM9 18h1v1h-1ZM9 19h1v1h-1ZM11 17h1v1h-1ZM11 18h1v1h-1Z",
+        "fill": "#7b7869"
+      },
+      {
+        "d": "M3 13h2v1h-2ZM3 14h2v1h-2ZM3 15h2v1h-2ZM3 16h2v1h-2ZM2 14h4v1h-4ZM2 15h4v1h-4Z",
+        "fill": "#33333a"
+      },
+      {
+        "d": "M10 13h2v1h-2ZM10 14h2v1h-2ZM7 14h2v1h-2ZM7 15h2v1h-2Z",
+        "fill": "#a3215c"
+      },
+      {
+        "d": "M2 6h1v1h-1Z",
+        "fill": "#7a2f2c"
+      }
+    ]
+  },
+  "backdrop": {
+    "scene": "gameboy"
+  }
+}

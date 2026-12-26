@@ -1,0 +1,225 @@
+{
+  "name": "warcraft",
+  "title": "Warcraft",
+  "version": "1.0.0",
+  "author": "Patrick Jaja",
+  "repository": "https://github.com/patrickjaja/claude-desktop-extra",
+  "tags": [
+    "gaming"
+  ],
+  "light": {
+    "--bg-000": "42 44.8% 94.2%",
+    "--bg-100": "42 44.8% 88.6%",
+    "--bg-200": "42 44.8% 85.7%",
+    "--bg-300": "42 44.8% 83.0%",
+    "--bg-400": "42 44.8% 80.2%",
+    "--bg-500": "42 44.8% 76.7%",
+    "--text-000": "35 37.3% 10.0%",
+    "--text-100": "35 37.3% 10.0%",
+    "--text-200": "36 34.8% 19.5%",
+    "--text-300": "36 34.8% 19.5%",
+    "--text-400": "38 32.4% 29.0%",
+    "--text-500": "38 32.4% 29.0%",
+    "--accent-brand": "220 67.5% 37.5%",
+    "--accent-000": "220 67.5% 40.5%",
+    "--accent-100": "220 67.5% 37.5%",
+    "--accent-200": "220 67.5% 37.5%",
+    "--accent-900": "220 40.5% 90.0%",
+    "--accent-pro-000": "95 59.7% 30.3%",
+    "--accent-pro-100": "95 59.7% 27.3%",
+    "--accent-pro-200": "95 59.7% 27.3%",
+    "--accent-pro-900": "95 35.8% 90.0%",
+    "--brand-000": "220 67.5% 40.5%",
+    "--brand-100": "220 67.5% 37.5%",
+    "--brand-200": "220 67.5% 37.5%",
+    "--brand-900": "0 0% 0%",
+    "--border-100": "38 29.1% 26.0%",
+    "--border-200": "38 29.1% 26.0%",
+    "--border-300": "38 29.1% 26.0%",
+    "--border-400": "38 29.1% 26.0%",
+    "--danger-000": "357 66.5% 37.5%",
+    "--danger-100": "357 66.5% 49.5%",
+    "--danger-200": "357 66.5% 37.5%",
+    "--danger-900": "357 39.9% 90.0%",
+    "--warning-000": "43 89.7% 30.6%",
+    "--warning-100": "43 89.7% 42.6%",
+    "--warning-200": "43 89.7% 30.6%",
+    "--warning-900": "43 53.8% 90.0%",
+    "--success-000": "143 45.0% 31.4%",
+    "--success-100": "143 45.0% 43.4%",
+    "--success-200": "143 45.0% 31.4%",
+    "--success-900": "143 27.0% 90.0%",
+    "--oncolor-100": "0 0.0% 100.0%",
+    "--oncolor-200": "0 0.0% 100.0%",
+    "--oncolor-300": "0 0.0% 100.0%",
+    "--pictogram-100": "35 37.3% 10.0%",
+    "--pictogram-200": "36 34.8% 19.5%",
+    "--pictogram-300": "38 32.4% 29.0%",
+    "--pictogram-400": "42 44.8% 83.0%",
+    "--claude-accent-clay": "#1f4aa0",
+    "--claude-foreground-color": "#231b10",
+    "--claude-background-color": "#efe7d5",
+    "--claude-secondary-color": "#625032",
+    "--claude-border": "#1f4aa018",
+    "--claude-border-300": "#1f4aa030",
+    "--claude-border-300-more": "#1f4aa055",
+    "--claude-text-100": "#231b10",
+    "--claude-text-200": "#433520",
+    "--claude-text-400": "#625032",
+    "--claude-text-500": "#625032",
+    "--claude-description-text": "#493b24"
+  },
+  "dark": {
+    "--bg-000": "28 30.9% 14.9%",
+    "--bg-100": "28 30.9% 10.8%",
+    "--bg-200": "28 30.9% 8.3%",
+    "--bg-300": "28 30.9% 6.2%",
+    "--bg-400": "28 30.9% 3.9%",
+    "--bg-500": "28 30.9% 1.8%",
+    "--text-000": "39 57.4% 88.0%",
+    "--text-100": "39 57.4% 88.0%",
+    "--text-200": "39 47.6% 77.8%",
+    "--text-300": "39 47.6% 77.8%",
+    "--text-400": "37 33.0% 62.5%",
+    "--text-500": "37 33.0% 62.5%",
+    "--accent-brand": "43 78.6% 57.8%",
+    "--accent-000": "43 78.6% 62.8%",
+    "--accent-100": "43 78.6% 57.8%",
+    "--accent-200": "43 78.6% 57.8%",
+    "--accent-900": "43 43.2% 24.0%",
+    "--accent-pro-000": "217 72.5% 72.3%",
+    "--accent-pro-100": "217 72.5% 67.3%",
+    "--accent-pro-200": "217 72.5% 67.3%",
+    "--accent-pro-900": "217 39.9% 24.0%",
+    "--brand-000": "43 78.6% 62.8%",
+    "--brand-100": "43 78.6% 57.8%",
+    "--brand-200": "43 78.6% 57.8%",
+    "--brand-900": "0 0% 0%",
+    "--border-100": "38 40.8% 74.0%",
+    "--border-200": "38 40.8% 74.0%",
+    "--border-300": "38 40.8% 74.0%",
+    "--border-400": "38 40.8% 74.0%",
+    "--danger-000": "3 77.5% 67.0%",
+    "--danger-100": "3 77.5% 60.0%",
+    "--danger-200": "3 77.5% 60.0%",
+    "--danger-900": "3 42.6% 24.0%",
+    "--warning-000": "37 86.6% 63.1%",
+    "--warning-100": "37 86.6% 56.1%",
+    "--warning-200": "37 86.6% 56.1%",
+    "--warning-900": "37 47.6% 24.0%",
+    "--success-000": "92 51.8% 57.4%",
+    "--success-100": "92 51.8% 50.4%",
+    "--success-200": "92 51.8% 50.4%",
+    "--success-900": "92 28.5% 24.0%",
+    "--oncolor-100": "39 74.2% 6.1%",
+    "--oncolor-200": "39 74.2% 6.1%",
+    "--oncolor-300": "39 74.2% 6.1%",
+    "--pictogram-100": "39 57.4% 88.0%",
+    "--pictogram-200": "39 47.6% 77.8%",
+    "--pictogram-300": "37 33.0% 62.5%",
+    "--pictogram-400": "28 30.9% 16.8%",
+    "--claude-accent-clay": "#e8b93f",
+    "--claude-foreground-color": "#f2e6cf",
+    "--claude-background-color": "#241b13",
+    "--claude-secondary-color": "#bfa780",
+    "--claude-border": "#e8b93f18",
+    "--claude-border-300": "#e8b93f30",
+    "--claude-border-300-more": "#e8b93f55",
+    "--claude-text-100": "#f2e6cf",
+    "--claude-text-200": "#e1ceac",
+    "--claude-text-400": "#bfa780",
+    "--claude-text-500": "#bfa780",
+    "--claude-description-text": "#d7c19c"
+  },
+  "spinner": {
+    "viewBox": "0 0 20 20",
+    "animation": "flip",
+    "paths": [
+      {
+        "d": "M3 6H5V7H3ZM9 6H11V7H9ZM2 7H3V8H2ZM11 7H12V8H11ZM1 8H2V13H1ZM12 8H13V13H12ZM2 13H3V15H2ZM11 13H12V15H11ZM3 15H4V16H3ZM10 15H11V16H10ZM4 17H10V20H4Z",
+        "fill": "#c24b3c"
+      },
+      {
+        "d": "M5 6H9V7H5ZM3 7H11V8H3ZM2 8H12V9H2ZM2 9H4V10H2ZM10 9H12V10H10ZM2 10H3V13H2ZM11 10H12V13H11ZM3 13H4V15H3ZM10 13H11V15H10Z",
+        "fill": "#b6362a"
+      },
+      {
+        "d": "M4 9H10V10H4ZM5 16H9V17H5Z",
+        "fill": "#3b7a1f"
+      },
+      {
+        "d": "M3 10H11V11H3ZM3 11H4V12H3ZM6 11H8V12H6ZM10 11H11V12H10ZM3 12H11V13H3ZM4 13H10V14H4ZM4 14H5V17H4ZM6 14H8V15H6ZM9 14H10V17H9ZM2 17H4V18H2ZM10 17H12V18H10ZM1 18H4V20H1ZM10 18H13V20H10Z",
+        "fill": "#5aa832"
+      },
+      {
+        "d": "M4 11H6V12H4ZM8 11H10V12H8ZM5 15H9V16H5Z",
+        "fill": "#1d1409"
+      },
+      {
+        "d": "M5 14H6V15H5ZM8 14H9V15H8Z",
+        "fill": "#f2e6cf"
+      },
+      {
+        "d": "M14 5H16V7H14ZM13 7H15V9H13ZM13 9H14V11H13ZM15 19H18V20H15Z",
+        "fill": "#8a5a26"
+      },
+      {
+        "d": "M18 4H20V5H18ZM17 5H19V6H17Z",
+        "fill": "#6b7379"
+      },
+      {
+        "d": "M16 2H19V3H16ZM15 3H20V4H15ZM15 4H18V5H15ZM16 5H17V6H16Z",
+        "fill": "#b3bbc2"
+      },
+      {
+        "d": "M14 17H17V18H14ZM14 18H19V19H14ZM14 19H15V20H14ZM18 19H19V20H18Z",
+        "fill": "#e8b93f"
+      }
+    ],
+    "paths2": [
+      {
+        "d": "M3 6H5V7H3ZM9 6H11V7H9ZM2 7H3V8H2ZM11 7H12V8H11ZM1 8H2V13H1ZM12 8H13V13H12ZM2 13H3V15H2ZM11 13H12V15H11ZM3 15H4V16H3ZM10 15H11V16H10ZM4 17H10V20H4Z",
+        "fill": "#c24b3c"
+      },
+      {
+        "d": "M5 6H9V7H5ZM3 7H11V8H3ZM2 8H12V9H2ZM2 9H4V10H2ZM10 9H12V10H10ZM2 10H3V13H2ZM11 10H12V13H11ZM3 13H4V15H3ZM10 13H11V15H10Z",
+        "fill": "#b6362a"
+      },
+      {
+        "d": "M4 9H10V10H4ZM5 16H9V17H5Z",
+        "fill": "#3b7a1f"
+      },
+      {
+        "d": "M3 10H11V11H3ZM3 11H4V12H3ZM6 11H8V12H6ZM10 11H11V12H10ZM3 12H11V13H3ZM4 13H10V14H4ZM4 14H5V17H4ZM6 14H8V15H6ZM9 14H10V17H9ZM2 17H4V18H2ZM10 17H12V18H10ZM1 18H4V20H1ZM10 18H13V20H10Z",
+        "fill": "#5aa832"
+      },
+      {
+        "d": "M4 11H6V12H4ZM8 11H10V12H8ZM5 15H9V16H5Z",
+        "fill": "#1d1409"
+      },
+      {
+        "d": "M5 14H6V15H5ZM8 14H9V15H8Z",
+        "fill": "#f2e6cf"
+      },
+      {
+        "d": "M11 6H13V7H11ZM12 7H14V8H12ZM13 8H15V9H13ZM14 9H16V10H14ZM15 10H17V11H15ZM16 11H18V12H16ZM17 12H19V13H17ZM15 19H18V20H15Z",
+        "fill": "#8a5a26"
+      },
+      {
+        "d": "M18 15H20V16H18ZM17 16H19V17H17Z",
+        "fill": "#6b7379"
+      },
+      {
+        "d": "M16 13H19V14H16ZM15 14H20V15H15ZM15 15H18V16H15ZM16 16H17V17H16Z",
+        "fill": "#b3bbc2"
+      },
+      {
+        "d": "M14 17H17V18H14ZM14 18H19V19H14ZM14 19H15V20H14ZM18 19H19V20H18Z",
+        "fill": "#e8b93f"
+      }
+    ]
+  },
+  "backdrop": {
+    "scene": "warcraft"
+  }
+}

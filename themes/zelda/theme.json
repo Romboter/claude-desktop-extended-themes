@@ -1,0 +1,225 @@
+{
+  "name": "zelda",
+  "title": "Zelda",
+  "version": "1.0.0",
+  "author": "Patrick Jaja",
+  "repository": "https://github.com/patrickjaja/claude-desktop-extra",
+  "tags": [
+    "gaming"
+  ],
+  "light": {
+    "--bg-000": "78 39.5% 97.2%",
+    "--bg-100": "78 39.5% 91.6%",
+    "--bg-200": "78 39.5% 88.6%",
+    "--bg-300": "78 39.5% 86.0%",
+    "--bg-400": "78 39.5% 83.2%",
+    "--bg-500": "78 39.5% 79.7%",
+    "--text-000": "111 29.2% 12.7%",
+    "--text-100": "111 29.2% 12.7%",
+    "--text-200": "108 22.3% 23.0%",
+    "--text-300": "108 22.3% 23.0%",
+    "--text-400": "106 15.3% 33.3%",
+    "--text-500": "106 15.3% 33.3%",
+    "--accent-brand": "146 57.4% 26.7%",
+    "--accent-000": "146 57.4% 29.7%",
+    "--accent-100": "146 57.4% 26.7%",
+    "--accent-200": "146 57.4% 26.7%",
+    "--accent-900": "146 34.4% 90.0%",
+    "--accent-pro-000": "220 60.0% 44.2%",
+    "--accent-pro-100": "220 60.0% 41.2%",
+    "--accent-pro-200": "220 60.0% 41.2%",
+    "--accent-pro-900": "220 36.0% 90.0%",
+    "--brand-000": "146 57.4% 29.7%",
+    "--brand-100": "146 57.4% 26.7%",
+    "--brand-200": "146 57.4% 26.7%",
+    "--brand-900": "0 0% 0%",
+    "--border-100": "91 21.5% 26.0%",
+    "--border-200": "91 21.5% 26.0%",
+    "--border-300": "91 21.5% 26.0%",
+    "--border-400": "91 21.5% 26.0%",
+    "--danger-000": "356 65.3% 38.4%",
+    "--danger-100": "356 65.3% 50.4%",
+    "--danger-200": "356 65.3% 38.4%",
+    "--danger-900": "356 39.2% 90.0%",
+    "--warning-000": "40 85.2% 31.8%",
+    "--warning-100": "40 85.2% 43.8%",
+    "--warning-200": "40 85.2% 31.8%",
+    "--warning-900": "40 51.1% 90.0%",
+    "--success-000": "95 61.6% 28.6%",
+    "--success-100": "95 61.6% 40.6%",
+    "--success-200": "95 61.6% 28.6%",
+    "--success-900": "95 37.0% 90.0%",
+    "--oncolor-100": "0 0.0% 100.0%",
+    "--oncolor-200": "0 0.0% 100.0%",
+    "--oncolor-300": "0 0.0% 100.0%",
+    "--pictogram-100": "111 29.2% 12.7%",
+    "--pictogram-200": "108 22.3% 23.0%",
+    "--pictogram-300": "106 15.3% 33.3%",
+    "--pictogram-400": "78 39.5% 86.0%",
+    "--claude-accent-clay": "#1d6b3f",
+    "--claude-foreground-color": "#1a2a17",
+    "--claude-background-color": "#edf2e1",
+    "--claude-secondary-color": "#4e6248",
+    "--claude-border": "#1d6b3f18",
+    "--claude-border-300": "#1d6b3f30",
+    "--claude-border-300-more": "#1d6b3f55",
+    "--claude-text-100": "#1a2a17",
+    "--claude-text-200": "#33482e",
+    "--claude-text-400": "#4e6248",
+    "--claude-text-500": "#4e6248",
+    "--claude-description-text": "#384d33"
+  },
+  "dark": {
+    "--bg-000": "137 28.1% 17.2%",
+    "--bg-100": "137 28.1% 12.5%",
+    "--bg-200": "137 28.1% 9.7%",
+    "--bg-300": "137 28.1% 7.4%",
+    "--bg-400": "137 28.1% 4.7%",
+    "--bg-500": "137 28.1% 2.4%",
+    "--text-000": "90 47.1% 93.3%",
+    "--text-100": "90 47.1% 93.3%",
+    "--text-200": "98 35.0% 83.5%",
+    "--text-300": "98 35.0% 83.5%",
+    "--text-400": "109 17.0% 68.8%",
+    "--text-500": "109 17.0% 68.8%",
+    "--accent-brand": "48 87.8% 52.0%",
+    "--accent-000": "48 87.8% 57.0%",
+    "--accent-100": "48 87.8% 52.0%",
+    "--accent-200": "48 87.8% 52.0%",
+    "--accent-900": "48 48.3% 24.0%",
+    "--accent-pro-000": "198 69.5% 75.4%",
+    "--accent-pro-100": "198 69.5% 70.4%",
+    "--accent-pro-200": "198 69.5% 70.4%",
+    "--accent-pro-900": "198 38.2% 24.0%",
+    "--brand-000": "48 87.8% 57.0%",
+    "--brand-100": "48 87.8% 52.0%",
+    "--brand-200": "48 87.8% 52.0%",
+    "--brand-900": "0 0% 0%",
+    "--border-100": "114 30.4% 74.0%",
+    "--border-200": "114 30.4% 74.0%",
+    "--border-300": "114 30.4% 74.0%",
+    "--border-400": "114 30.4% 74.0%",
+    "--danger-000": "1 74.9% 71.1%",
+    "--danger-100": "1 74.9% 64.1%",
+    "--danger-200": "1 74.9% 64.1%",
+    "--danger-900": "1 41.2% 24.0%",
+    "--warning-000": "38 79.3% 63.5%",
+    "--warning-100": "38 79.3% 56.5%",
+    "--warning-200": "38 79.3% 56.5%",
+    "--warning-900": "38 43.6% 24.0%",
+    "--success-000": "127 50.8% 69.5%",
+    "--success-100": "127 50.8% 62.5%",
+    "--success-200": "127 50.8% 62.5%",
+    "--success-900": "127 27.9% 24.0%",
+    "--oncolor-100": "46 88.6% 6.9%",
+    "--oncolor-200": "46 88.6% 6.9%",
+    "--oncolor-300": "46 88.6% 6.9%",
+    "--pictogram-100": "90 47.1% 93.3%",
+    "--pictogram-200": "98 35.0% 83.5%",
+    "--pictogram-300": "109 17.0% 68.8%",
+    "--pictogram-400": "137 28.1% 18.5%",
+    "--claude-accent-clay": "#f0c419",
+    "--claude-foreground-color": "#eef6e6",
+    "--claude-background-color": "#17291c",
+    "--claude-secondary-color": "#a7bda2",
+    "--claude-border": "#f0c41918",
+    "--claude-border-300": "#f0c41930",
+    "--claude-border-300-more": "#f0c41955",
+    "--claude-text-100": "#eef6e6",
+    "--claude-text-200": "#d1e4c6",
+    "--claude-text-400": "#a7bda2",
+    "--claude-text-500": "#a7bda2",
+    "--claude-description-text": "#c3d8b9"
+  },
+  "spinner": {
+    "viewBox": "0 0 16 16",
+    "animation": "flip",
+    "paths": [
+      {
+        "d": "M4 0h4v1h-4Z M11 0h1v1h-1Z M14 0h1v1h-1Z M3 1h1v1h-1Z M8 1h1v1h-1Z M11 1h1v1h-1Z M14 1h1v1h-1Z M2 2h1v1h-1Z M9 2h1v1h-1Z M11 2h1v1h-1Z M14 2h1v1h-1Z M2 3h1v1h-1Z M9 3h1v1h-1Z M11 3h1v1h-1Z M14 3h1v1h-1Z M2 4h1v1h-1Z M9 4h1v1h-1Z M11 4h1v1h-1Z M14 4h1v1h-1Z M2 5h1v1h-1Z M9 5h1v1h-1Z M11 5h1v1h-1Z M14 5h1v1h-1Z M2 6h1v1h-1Z M4 6h1v1h-1Z M7 6h1v1h-1Z M9 6h1v1h-1Z M11 6h1v1h-1Z M14 6h1v1h-1Z M2 7h1v1h-1Z M9 7h2v1h-2Z M14 7h1v1h-1Z M1 8h1v1h-1Z M10 8h2v1h-2Z M14 8h1v1h-1Z M1 9h1v1h-1Z M11 9h1v1h-1Z M14 9h1v1h-1Z M1 10h1v1h-1Z M10 10h2v1h-2Z M14 10h1v1h-1Z M1 11h1v1h-1Z M10 11h1v1h-1Z M1 12h1v1h-1Z M10 12h1v1h-1Z M2 13h1v1h-1Z M5 13h2v1h-2Z M9 13h1v1h-1Z M2 14h1v1h-1Z M5 14h2v1h-2Z M9 14h1v1h-1Z M2 15h1v1h-1Z M5 15h2v1h-2Z M9 15h1v1h-1Z",
+        "fill": "#16240f"
+      },
+      {
+        "d": "M3 4h6v1h-6Z M2 9h1v1h-1Z M9 9h1v1h-1Z",
+        "fill": "#1f7a35"
+      },
+      {
+        "d": "M12 8h2v1h-2Z M12 9h2v1h-2Z M2 11h8v1h-8Z M3 15h2v1h-2Z M7 15h2v1h-2Z",
+        "fill": "#7b4a1e"
+      },
+      {
+        "d": "M6 1h2v1h-2Z M4 2h5v1h-5Z M3 3h6v1h-6Z M3 8h7v1h-7Z M3 9h6v1h-6Z M3 10h6v1h-6Z M2 12h8v1h-8Z",
+        "fill": "#34a94b"
+      },
+      {
+        "d": "M4 1h2v1h-2Z M3 2h1v1h-1Z M2 8h1v1h-1Z",
+        "fill": "#4ec863"
+      },
+      {
+        "d": "M4 5h4v1h-4Z M3 6h1v1h-1Z M5 6h2v1h-2Z M8 6h1v1h-1Z M3 7h6v1h-6Z M10 9h1v1h-1Z M2 10h1v1h-1Z M9 10h1v1h-1Z M3 13h2v1h-2Z M7 13h2v1h-2Z M3 14h2v1h-2Z M7 14h2v1h-2Z",
+        "fill": "#f0c08c"
+      },
+      {
+        "d": "M3 5h1v1h-1Z M8 5h1v1h-1Z",
+        "fill": "#c9902f"
+      },
+      {
+        "d": "M13 0h1v1h-1Z M13 1h1v1h-1Z M13 2h1v1h-1Z M13 3h1v1h-1Z M13 4h1v1h-1Z M13 5h1v1h-1Z M13 6h1v1h-1Z",
+        "fill": "#9fbdd2"
+      },
+      {
+        "d": "M12 0h1v1h-1Z M12 1h1v1h-1Z M12 2h1v1h-1Z M12 3h1v1h-1Z M12 4h1v1h-1Z M12 5h1v1h-1Z M12 6h1v1h-1Z",
+        "fill": "#eef6fb"
+      },
+      {
+        "d": "M11 7h3v1h-3Z M12 10h2v1h-2Z",
+        "fill": "#f2c231"
+      }
+    ],
+    "paths2": [
+      {
+        "d": "M4 0h4v1h-4Z M3 1h1v1h-1Z M8 1h1v1h-1Z M2 2h1v1h-1Z M9 2h1v1h-1Z M2 3h1v1h-1Z M9 3h1v1h-1Z M2 4h1v1h-1Z M9 4h1v1h-1Z M2 5h1v1h-1Z M9 5h1v1h-1Z M2 6h1v1h-1Z M4 6h1v1h-1Z M7 6h1v1h-1Z M9 6h1v1h-1Z M2 7h1v1h-1Z M9 7h1v1h-1Z M1 8h1v1h-1Z M10 8h6v1h-6Z M1 9h1v1h-1Z M1 10h1v1h-1Z M1 11h1v1h-1Z M10 11h1v1h-1Z M1 12h1v1h-1Z M10 12h1v1h-1Z M2 13h1v1h-1Z M5 13h2v1h-2Z M9 13h1v1h-1Z M2 14h1v1h-1Z M5 14h2v1h-2Z M9 14h1v1h-1Z M2 15h1v1h-1Z M5 15h1v1h-1Z",
+        "fill": "#16240f"
+      },
+      {
+        "d": "M3 4h6v1h-6Z M2 9h1v1h-1Z",
+        "fill": "#1f7a35"
+      },
+      {
+        "d": "M2 11h8v1h-8Z M7 14h2v1h-2Z M3 15h2v1h-2Z",
+        "fill": "#7b4a1e"
+      },
+      {
+        "d": "M6 1h2v1h-2Z M4 2h5v1h-5Z M3 3h6v1h-6Z M3 8h7v1h-7Z M3 9h6v1h-6Z M3 10h6v1h-6Z M2 12h8v1h-8Z",
+        "fill": "#34a94b"
+      },
+      {
+        "d": "M4 1h2v1h-2Z M3 2h1v1h-1Z M2 8h1v1h-1Z",
+        "fill": "#4ec863"
+      },
+      {
+        "d": "M4 5h4v1h-4Z M3 6h1v1h-1Z M5 6h2v1h-2Z M8 6h1v1h-1Z M3 7h6v1h-6Z M9 9h1v1h-1Z M2 10h1v1h-1Z M9 10h1v1h-1Z M3 13h2v1h-2Z M7 13h2v1h-2Z M3 14h2v1h-2Z",
+        "fill": "#f0c08c"
+      },
+      {
+        "d": "M3 5h1v1h-1Z M8 5h1v1h-1Z",
+        "fill": "#c9902f"
+      },
+      {
+        "d": "M11 10h4v1h-4Z",
+        "fill": "#9fbdd2"
+      },
+      {
+        "d": "M11 9h5v1h-5Z",
+        "fill": "#eef6fb"
+      },
+      {
+        "d": "M10 9h1v1h-1Z M10 10h1v1h-1Z",
+        "fill": "#f2c231"
+      }
+    ]
+  },
+  "backdrop": {
+    "scene": "zelda"
+  }
+}
